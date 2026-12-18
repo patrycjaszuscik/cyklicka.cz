@@ -3786,6 +3786,18 @@
     });
   });
 
+  /* links shared before the move to real paths still carry '#/...' — 
+     rewrite them once so an old link lands on the right page */
+  if (location.hash.indexOf('#/') === 0) {
+    const legacy = location.hash.slice(1);
+    if (legacy.length > 1) {
+      const clean = legacy.replace(/\/+$/, '') + '/';
+      history.replaceState(null, '', clean);
+    } else {
+      history.replaceState(null, '', '/');
+    }
+  }
+
   /* the crawler-readable copy of this route; the app replaces it */
   const pre = document.getElementById('prerender');
   if (pre) pre.remove();
