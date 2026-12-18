@@ -30,8 +30,14 @@ biohacking practice, and traditional folk use.
 
 ## Key pages
 
+Every supplement, topic, area and cycle phase has its own URL and its own page:
+
 - [Homepage](https://cyklicka.cz/): search, life stages, health areas, cycle
-- [Sources](https://cyklicka.cz/): named clinical trials and reviews, newest first
+- Supplements: https://cyklicka.cz/doplnek/{id}/ — e.g. /doplnek/magnesium/, /doplnek/vitamin-d3/
+- Health topics: https://cyklicka.cz/tema/{id}/ — e.g. /tema/pcos/, /tema/meno/, /tema/acne/
+- Areas: https://cyklicka.cz/oblast/{id}/ — cycle, stage, body, health, herbs, life
+- Cycle phases: https://cyklicka.cz/cyklus/faze/{id}/
+- Full list: https://cyklicka.cz/sitemap.xml (112 URLs)
 
 ## Contact
 
