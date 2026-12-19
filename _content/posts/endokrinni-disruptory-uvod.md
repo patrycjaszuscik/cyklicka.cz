@@ -5,6 +5,16 @@ status: draft
 lang: [cs, en]
 reviewed: 2026-12-19
 read_min: 12
+hero_figure: tiers
+pillar_name_cs: Endokrinní disruptory
+pillar_name_en: Endocrine disruptors
+related:
+  - doplnek/nac|NAC|NAC
+  - tema/hormonal|Hormony|Hormones
+  - tema/gut|Trávení|Digestion
+  - doplnek/probiotics|Probiotika|Probiotics
+  - tema/pcos|PCOS|PCOS
+  - doplnek/magnesium|Hořčík|Magnesium
 cs:
   title: "Endokrinní disruptory: co to je a proč se týkají hlavně žen"
   lede: "Látky, které si tělo splete s hormonem. Tři kategorie místo jednoho poplachu — co je prokázané, co se sleduje a kde začíná strašení."
@@ -94,6 +104,8 @@ Signál existuje, ale chybí spolehlivý odhad dávky u člověka nebo dostateč
 
 ## Hazard versus riziko
 
+{{figure:hazard}}
+
 Jediný pojmový rozdíl, bez kterého se v tomhle tématu nelze zorientovat.
 
 - **Hazard** = může ta látka za nějakých okolností škodit?
@@ -170,6 +182,8 @@ On phthalates the evidence is more interesting than either side usually admits. 
 **Overblown — detox protocols and imported alarms.** Your liver and kidneys clear these compounds continuously and no supplement demonstrably speeds that up. What works is reducing input, plus fibre and water. Atrazine alarm doesn't apply to food bought in the EU.
 
 ## Hazard versus risk
+
+{{figure:hazard}}
 
 **Hazard** = can this cause harm under some circumstances. **Risk** = will it, at the dose you actually meet. IARC classifies hazard only; Group 2A holds glyphosate alongside red meat and night-shift work. Saying so isn't minimising — it's the difference between informing someone and frightening them.
 

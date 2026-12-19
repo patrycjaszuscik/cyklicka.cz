@@ -1,0 +1,41 @@
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hazard versus risk, IARC group 2A">
+  <style>
+    .ft { font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; }
+    .q  { font-size: 15px; font-weight: 800; fill: #170c12; }
+    .a  { font-size: 13.5px; font-weight: 500; fill: #4b3742; }
+    .t  { font-size: 12px; font-weight: 800; letter-spacing: .12em; fill: #6d5763; }
+    .n  { font-size: 14px; font-weight: 700; fill: #170c12; }
+    .cap{ font-size: 12px; font-weight: 600; fill: #6d5763; letter-spacing: .04em; }
+  </style>
+  <rect width="760" height="330" fill="#fbf5f2"/>
+
+  <rect x="30" y="24" width="340" height="104" rx="14" fill="#fff" stroke="#efe0e2"/>
+  <text x="50" y="54" class="ft q">HAZARD</text>
+  <text x="50" y="80" class="ft a">Can this substance cause harm</text>
+  <text x="50" y="100" class="ft a">under some circumstances?</text>
+  <text x="50" y="120" class="ft a" fill="#c2185b" font-weight="700">This is what IARC classifies.</text>
+
+  <rect x="390" y="24" width="340" height="104" rx="14" fill="#fff" stroke="#efe0e2"/>
+  <text x="410" y="54" class="ft q">RISK</text>
+  <text x="410" y="80" class="ft a">Will it, at the dose you</text>
+  <text x="410" y="100" class="ft a">actually encounter?</text>
+  <text x="410" y="120" class="ft a" fill="#c2185b" font-weight="700">IARC does not say this.</text>
+
+  <text x="30" y="170" class="ft t">WHAT ELSE IS IN IARC GROUP 2A</text>
+  <text x="30" y="190" class="ft a">“probably carcinogenic to humans”</text>
+
+  <rect x="30" y="206" width="222" height="66" rx="12" fill="#a8628f" opacity=".10"/>
+  <text x="48" y="236" class="ft n">Glyphosate</text>
+  <text x="48" y="258" class="ft a">herbicide</text>
+
+  <rect x="269" y="206" width="222" height="66" rx="12" fill="#a8628f" opacity=".10"/>
+  <text x="287" y="236" class="ft n">Red meat</text>
+  <text x="287" y="258" class="ft a">beef, pork, lamb</text>
+
+  <rect x="508" y="206" width="222" height="66" rx="12" fill="#a8628f" opacity=".10"/>
+  <text x="526" y="236" class="ft n">Night-shift work</text>
+  <text x="526" y="258" class="ft a">circadian disruption</text>
+
+  <text x="30" y="300" class="ft a">The same box does not mean the same risk. It means a similar level of confidence that</text>
+  <text x="30" y="318" class="ft a">they can cause harm at some dose.</text>
+</svg>

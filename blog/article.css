@@ -1,0 +1,178 @@
+/* ── Cyklická blog — article template ──────────────────────────────── */
+
+.read-bar {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0;
+  background: var(--accent); z-index: 999; transition: width .08s linear;
+}
+.art-page .topbar { position: sticky; top: 0; }
+.segmented .seg {
+  display: inline-block; padding: 6px 13px; border-radius: 999px;
+  font-size: .8rem; font-weight: 700; color: var(--ink-dim); text-decoration: none;
+}
+.segmented .seg.on { background: var(--dark); color: #fff; }
+
+.article { max-width: 760px; padding-bottom: 60px; }
+.back-link {
+  display: inline-block; margin: 26px 0 0; color: var(--ink-dim);
+  font-size: .86rem; font-weight: 600; text-decoration: none;
+}
+.back-link:hover { color: var(--accent); }
+
+.art-tag {
+  margin: 22px 0 0; font-size: .72rem; font-weight: 800; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--accent);
+}
+.article h1 {
+  margin: 12px 0 0; font-family: var(--font-ui); font-weight: 600;
+  font-size: clamp(1.9rem, 4.2vw, 2.85rem); line-height: 1.14; letter-spacing: -.028em;
+}
+.art-lede {
+  margin: 16px 0 0; font-size: 1.1rem; line-height: 1.6; color: var(--ink-soft);
+}
+.art-meta {
+  margin: 18px 0 0; padding-bottom: 24px; border-bottom: 1px solid var(--border);
+  font-size: .84rem; color: var(--ink-dim);
+}
+
+/* ── quick answer ── */
+.quick {
+  margin: 30px 0 0; background: var(--surface); border: 1px solid var(--border-lift);
+  border-radius: var(--r-xl); padding: 26px 28px; box-shadow: var(--shadow-s);
+}
+.quick h2 {
+  margin: 0 0 4px; font-family: var(--font-display); font-style: italic;
+  font-weight: 600; font-size: 1.3rem; text-align: center;
+}
+.quick ul { margin: 16px 0 0; padding: 0; list-style: none; }
+.quick li {
+  position: relative; padding: 0 0 0 26px; margin-top: 13px;
+  font-size: .97rem; line-height: 1.6; color: var(--ink-soft);
+}
+.quick li::before {
+  content: ''; position: absolute; left: 6px; top: .62em;
+  width: 7px; height: 7px; border-radius: 50%; background: var(--accent); opacity: .5;
+}
+.quick li strong { color: var(--ink); }
+
+/* ── figures ── */
+.fig { margin: 34px 0 0; }
+.fig svg {
+  display: block; width: 100%; height: auto;
+  border: 1px solid var(--border); border-radius: var(--r-lg);
+}
+.hero-fig { margin-top: 30px; }
+
+/* ── collapsible sections ── */
+.sec {
+  margin-top: 14px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r-lg); overflow: hidden;
+}
+.sec > summary {
+  list-style: none; cursor: pointer; padding: 19px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  font-family: var(--font-ui); font-weight: 700; font-size: 1.12rem;
+  letter-spacing: -.018em; color: var(--ink);
+}
+.sec > summary::-webkit-details-marker { display: none; }
+.sec > summary::after {
+  content: ''; flex: none; width: 10px; height: 10px; margin-right: 2px;
+  border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent);
+  transform: rotate(45deg) translate(-2px, -2px);
+  transition: transform .25s var(--ease);
+}
+.sec[open] > summary::after { transform: rotate(-135deg) translate(-2px, -2px); }
+.sec > summary:hover { background: var(--surface-2); }
+.sec-body { padding: 2px 24px 24px; }
+
+.sec-body p, .action p {
+  margin: 14px 0 0; font-size: 1rem; line-height: 1.68; color: var(--ink-soft);
+}
+.sec-body h3, .action h3 {
+  margin: 28px 0 0; font-size: 1.04rem; font-weight: 700;
+  letter-spacing: -.014em; color: var(--ink);
+}
+.sec-body ul, .sec-body ol, .action ul, .action ol {
+  margin: 14px 0 0; padding-left: 22px; color: var(--ink-soft);
+}
+.sec-body li, .action li { margin-top: 9px; font-size: 1rem; line-height: 1.62; }
+.sec-body strong, .action strong { color: var(--ink); font-weight: 700; }
+.sec-body hr { display: none; }
+
+.sec-body blockquote, .action blockquote {
+  margin: 22px 0 0; padding: 16px 20px; border-left: 3px solid var(--accent);
+  background: var(--surface-2); border-radius: 0 var(--r-md) var(--r-md) 0;
+}
+.sec-body blockquote p { margin: 0; font-size: 1rem; color: var(--ink); }
+
+/* ── action block ── */
+.action {
+  margin-top: 30px; background: var(--surface-2);
+  border: 1px solid var(--border-lift); border-radius: var(--r-xl); padding: 26px 28px;
+}
+.action h2 {
+  margin: 0; font-family: var(--font-display); font-style: italic;
+  font-weight: 600; font-size: 1.3rem; text-align: center;
+}
+.action ol { counter-reset: a; list-style: none; padding: 0; margin-top: 18px; }
+.action ol li {
+  position: relative; padding-left: 38px; margin-top: 15px;
+}
+.action ol li::before {
+  counter-increment: a; content: counter(a);
+  position: absolute; left: 0; top: -1px;
+  width: 25px; height: 25px; border-radius: 50%;
+  background: var(--accent); color: #fff;
+  font-size: .78rem; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* ── related ── */
+.related { margin-top: 36px; }
+.related h2 {
+  margin: 0 0 16px; font-family: var(--font-display); font-style: italic;
+  font-weight: 600; font-size: 1.3rem; text-align: center;
+}
+.relg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.relc {
+  display: block; padding: 15px 17px; text-decoration: none;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  transition: border-color .25s var(--ease), box-shadow .25s var(--ease);
+}
+.relc:hover { border-color: var(--border-lift); box-shadow: var(--shadow-s); }
+.relc b { display: block; font-size: .95rem; font-weight: 700; color: var(--ink); }
+.relc span { display: block; margin-top: 4px; font-size: .76rem; color: var(--ink-dim); }
+
+/* ── sources ── */
+.srcs-sec { margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--border); }
+.srcs-sec h2 {
+  margin: 0 0 14px; font-family: var(--font-display); font-style: italic;
+  font-weight: 600; font-size: 1.3rem; text-align: center;
+}
+.srcs-sec ol { padding-left: 20px; color: var(--ink-dim); }
+.srcs-sec li { margin-top: 9px; font-size: .88rem; line-height: 1.55; }
+.srcs-sec p { margin-top: 16px; font-size: .88rem; color: var(--ink-dim); line-height: 1.6; }
+.srcs-sec em { color: var(--ink-dim); }
+
+.reviewed {
+  margin-top: 26px; text-align: center; font-size: .82rem; color: var(--ink-dim);
+}
+
+@media (max-width: 700px) {
+  .relg { grid-template-columns: 1fr; }
+  .quick, .action { padding: 22px 19px; }
+  .sec > summary { padding: 17px 18px; font-size: 1.04rem; }
+  .sec-body { padding: 2px 18px 20px; }
+}
+
+/* markdown `---` separators are structural, not visual */
+.quick hr, .action hr, .srcs-sec hr, .related hr { display: none; }
+
+/* Figures ship two variants: wide for desktop, 2:3 vertical for mobile.
+   The vertical one doubles as the Pinterest pin, so there is one asset
+   to keep in sync rather than two. */
+.fig-tall { display: none; }
+@media (max-width: 760px) {
+  .fig-wide { display: none; }
+  .fig-tall { display: block; }
+}

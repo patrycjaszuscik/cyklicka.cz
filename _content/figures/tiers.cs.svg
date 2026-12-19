@@ -1,0 +1,43 @@
+<svg viewBox="0 0 760 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tři kategorie důkazů o endokrinních disruptorech">
+  <style>
+    .ft { font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; }
+    .lbl { font-size: 13px; font-weight: 800; letter-spacing: .13em; }
+    .hd  { font-size: 18px; font-weight: 700; fill: #170c12; }
+    .bd  { font-size: 14px; font-weight: 500; fill: #4b3742; }
+    .sm  { font-size: 12.5px; font-weight: 500; fill: #6d5763; }
+    .cap { font-size: 12px; font-weight: 600; fill: #6d5763; letter-spacing: .04em; }
+  </style>
+  <rect width="760" height="500" fill="#fbf5f2"/>
+
+  <g class="ft">
+    <rect x="30" y="28" width="700" height="134" rx="16" fill="#5f8a63" opacity=".10"/>
+    <rect x="30" y="28" width="4" height="134" rx="2" fill="#3f6b43"/>
+    <text x="52" y="56" class="lbl" fill="#3f6b43">PROKÁZÁNO</text>
+    <text x="52" y="84" class="hd">Ftaláty · bisfenoly (BPA, BPS)</text>
+    <text x="52" y="110" class="bd">Měřitelný hormonální účinek u člověka. EU je reguluje.</text>
+    <text x="52" y="134" class="sm">EFSA 2023: bezpečná dávka BPA snížena ~20 000×.</text>
+    <text x="52" y="152" class="sm">Nařízení (EU) 2024/3190 — zákaz v obalech na jídlo od 1/2025.</text>
+  </g>
+
+  <g class="ft">
+    <rect x="30" y="178" width="700" height="134" rx="16" fill="#a8763f" opacity=".12"/>
+    <rect x="30" y="178" width="4" height="134" rx="2" fill="#8a5c28"/>
+    <text x="52" y="206" class="lbl" fill="#8a5c28">SLEDUJEME</text>
+    <text x="52" y="234" class="hd">PFAS · mikroplasty · směsný efekt</text>
+    <text x="52" y="260" class="bd">Signál existuje. Dávka a dopad u člověka zatím nejsou spolehlivě</text>
+    <text x="52" y="280" class="bd">změřené.</text>
+    <text x="52" y="302" class="sm">Nejde o „bezpečné" — jde o „zatím nevíme kolik".</text>
+  </g>
+
+  <g class="ft">
+    <rect x="30" y="328" width="700" height="134" rx="16" fill="#a8628f" opacity=".11"/>
+    <rect x="30" y="328" width="4" height="134" rx="2" fill="#7d4169"/>
+    <text x="52" y="356" class="lbl" fill="#7d4169">PŘEHNANÉ</text>
+    <text x="52" y="384" class="hd">„Detox" kúry · americké poplachy o atrazinu</text>
+    <text x="52" y="410" class="bd">Játra a ledviny tyto látky odbourávají nepřetržitě. Žádný doplněk</text>
+    <text x="52" y="430" class="bd">to prokazatelně nezrychlí.</text>
+    <text x="52" y="452" class="sm">Atrazin je v EU zakázaný od roku 2004.</text>
+  </g>
+
+  <text x="30" y="486" class="ft cap">cyklicka.cz · podle EFSA, ECHA a Endocrine Society · ověřeno 12/2026</text>
+</svg>

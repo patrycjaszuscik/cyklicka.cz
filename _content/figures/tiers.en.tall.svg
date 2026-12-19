@@ -1,0 +1,59 @@
+<svg viewBox="0 0 1000 1500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three evidence tiers for endocrine disruptors">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800');
+    .ft{font-family:'Plus Jakarta Sans',-apple-system,sans-serif}
+    .eyebrow{font-size:26px;font-weight:800;letter-spacing:.2em;fill:#c2185b}
+    .title{font-size:62px;font-weight:600;letter-spacing:-.02em;fill:#170c12}
+    .kicker{font-size:28px;font-weight:500;fill:#4b3742}
+    .lbl{font-size:25px;font-weight:800;letter-spacing:.16em}
+    .hd{font-size:40px;font-weight:700;fill:#170c12}
+    .bd{font-size:28px;font-weight:500;fill:#4b3742}
+    .sm{font-size:24px;font-weight:500;fill:#6d5763}
+    .brand{font-size:26px;font-weight:800;letter-spacing:.16em;fill:#c2185b}
+    .foot{font-size:21px;font-weight:500;fill:#6d5763}
+  </style>
+  <rect width="1000" height="1500" fill="#fbf5f2"/>
+
+  <g class="ft">
+    <text x="70" y="104" class="eyebrow">ENDOCRINE DISRUPTORS</text>
+    <text x="70" y="186" class="title">Three categories</text>
+    <text x="70" y="252" class="title">instead of one alarm</text>
+    <text x="70" y="310" class="kicker">What is established, what is watched, where fear marketing begins.</text>
+    <line x1="70" y1="348" x2="930" y2="348" stroke="#dcc7cb"/>
+  </g>
+
+  <g class="ft">
+    <rect x="70" y="386" width="860" height="312" rx="26" fill="#5f8a63" opacity=".10"/>
+    <rect x="70" y="386" width="8" height="312" rx="4" fill="#3f6b43"/>
+    <text x="114" y="444" class="lbl" fill="#3f6b43">ESTABLISHED</text>
+    <text x="114" y="506" class="hd">Phthalates · bisphenols</text>
+    <text x="114" y="556" class="hd">(BPA, BPS)</text>
+    <text x="114" y="610" class="bd">Measurable hormonal effect in humans.</text>
+    <text x="114" y="648" class="sm">EFSA 2023: safe daily dose for BPA cut ~20,000-fold.</text>
+    <text x="114" y="680" class="sm">Regulation (EU) 2024/3190 — banned in packaging from 1/2025.</text>
+  </g>
+
+  <g class="ft">
+    <rect x="70" y="726" width="860" height="268" rx="26" fill="#a8763f" opacity=".13"/>
+    <rect x="70" y="726" width="8" height="268" rx="4" fill="#8a5c28"/>
+    <text x="114" y="784" class="lbl" fill="#8a5c28">UNDER WATCH</text>
+    <text x="114" y="846" class="hd">PFAS · microplastics</text>
+    <text x="114" y="896" class="hd">mixture effects</text>
+    <text x="114" y="946" class="bd">The signal exists. The human dose does not yet.</text>
+    <text x="114" y="978" class="sm">Not “safe” — “we don’t yet know how much”.</text>
+  </g>
+
+  <g class="ft">
+    <rect x="70" y="1022" width="860" height="268" rx="26" fill="#a8628f" opacity=".11"/>
+    <rect x="70" y="1022" width="8" height="268" rx="4" fill="#7d4169"/>
+    <text x="114" y="1080" class="lbl" fill="#7d4169">OVERBLOWN</text>
+    <text x="114" y="1142" class="hd">“Detox” protocols</text>
+    <text x="114" y="1192" class="hd">imported alarm</text>
+    <text x="114" y="1242" class="bd">Your liver and kidneys clear these continuously.</text>
+    <text x="114" y="1274" class="sm">Atrazine has been banned in the EU since 2004.</text>
+  </g>
+
+  <line x1="70" y1="1346" x2="930" y2="1346" stroke="#dcc7cb"/>
+  <text x="70" y="1400" class="ft brand">CYKLICKÁ.CZ</text>
+  <text x="70" y="1440" class="ft foot">After EFSA, ECHA and the Endocrine Society · reviewed 12/2026</text>
+</svg>
