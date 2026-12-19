@@ -163,7 +163,7 @@
     { id: 'vitamin-d3', art: 'immunity', key: 'immunity', tier: 'core', when: 'any', food: 'with', ev: 3,
       d: { v: '800–2 000', u: 'IU', per: 'winterDaily' },
       topics: ['teens','adult25','peri','meno','pregnancy','bone','immunity','mind','pcos','poi','thyroid'],
-      cs: { name: 'Vitamin D3', blurb: 'Pomáhá tělu vstřebat vápník, podporuje imunitu a náladu. Přes zimu ho má většina z nás málo.', note: 'Kolik potřebujete, závisí na slunci a typu pleti. Před vyššími dávkami je fajn nechat si změřit hladinu.' },
+      cs: { name: 'Vitamin D3', blurb: 'Pomáhá tělu vstřebat vápník, podporuje imunitu a náladu. Přes zimu ho má většina z nás málo.', note: 'Kolik potřebuješ, závisí na slunci a typu pleti. Před vyššími dávkami je fajn nechat si změřit hladinu.' },
       en: { name: 'Vitamin D3', blurb: 'Helps the body absorb calcium, and supports immunity and mood. Most of us run low in winter.', note: 'How much you need depends on sun and skin tone. Worth testing before going higher.' } },
 
     { id: 'magnesium', art: 'sleep', key: 'sleep', tier: 'core', when: 'evening', food: 'any', ev: 3,
@@ -175,19 +175,19 @@
     { id: 'iron', art: 'energy', key: 'energy', tier: 'core', when: 'morning', food: 'empty', ev: 3,
       d: { v: '18', u: 'mg', per: 'daily' },
       topics: ['teens','cycle','preconception','pregnancy','postpartum','adult25','energy','hiit','thyroid'],
-      cs: { name: 'Železo', blurb: 'Nahrazuje to, co odnese menstruace. Nízké železo bývá nejčastější důvod, proč jste pořád unavená.', note: 'Berte s vitaminem C a mimo kávu či čaj. Nejdřív si ale nechte změřit krev — železo navíc tělu nesvědčí.' },
+      cs: { name: 'Železo', blurb: 'Nahrazuje to, co odnese menstruace. Nízké železo bývá nejčastější důvod, proč jsi pořád unavená.', note: 'Ber s vitaminem C a mimo kávu či čaj. Nejdřív si ale nech změřit krev — železo navíc tělu nesvědčí.' },
       en: { name: 'Iron', blurb: 'Replaces what your period takes. Low iron is the most common reason for constant tiredness.', note: 'Take with vitamin C, away from coffee or tea. Test first — extra iron is not harmless.' } },
 
     { id: 'omega-3', art: 'heart', key: 'heart', tier: 'core', when: 'any', food: 'with', ev: 3,
       d: { v: '250–1 000', u: 'mg', per: 'daily' },
       topics: ['pregnancy','postpartum','adult25','peri','meno','heart','mind','skin','nerves','recovery','pcos','endo','acne'],
-      cs: { name: 'Omega-3', blurb: 'Podporuje srdce, mozek, náladu i pokožku. Jedna z mála věcí, které dávají smysl v každém věku.', note: 'Z řas je rostlinná varianta. U rybího oleje hledejte nezávislé testování na těžké kovy.' },
+      cs: { name: 'Omega-3', blurb: 'Podporuje srdce, mozek, náladu i pokožku. Jedna z mála věcí, které dávají smysl v každém věku.', note: 'Z řas je rostlinná varianta. U rybího oleje hledej nezávislé testování na těžké kovy.' },
       en: { name: 'Omega-3', blurb: 'Supports heart, brain, mood, and skin. One of the few things that make sense at any age.', note: 'Algae oil is the plant version. For fish oil, look for third-party testing.' } },
 
     { id: 'b12', art: 'energy', key: 'energy', tier: 'core', when: 'morning', food: 'any', ev: 3,
       d: { v: '2,4–100', u: 'µg', per: 'daily' },
       topics: ['teens','adult25','peri','meno','energy','nerves','mind'],
-      cs: { name: 'Vitamin B12', blurb: 'Drží v chodu nervy a přeměnu jídla na energii. Z rostlin ho nezískáte.', note: 'Pokud nejíte maso nebo berete léky na žaludeční kyselinu, hladinu si čas od času zkontrolujte.' },
+      cs: { name: 'Vitamin B12', blurb: 'Drží v chodu nervy a přeměnu jídla na energii. Z rostlin ho nezískáš.', note: 'Pokud nejíš maso nebo bereš léky na žaludeční kyselinu, hladinu si čas od času zkontroluj.' },
       en: { name: 'Vitamin B12', blurb: 'Keeps nerves running and turns food into energy. Plants do not provide it.', note: 'If you skip meat or take acid-reducing medication, check your levels now and then.' } },
 
     { id: 'protein', art: 'muscle', key: 'strength', tier: 'core', when: 'any', food: 'any', ev: 3,
@@ -211,7 +211,7 @@
     { id: 'calcium', art: 'bone', key: 'bone', tier: 'support', when: 'any', food: 'with', ev: 3,
       d: { v: '1 000–1 200', u: 'mg', per: 'daily' },
       topics: ['teens','peri','meno','bone','pregnancy','poi'],
-      cs: { name: 'Vápník', blurb: 'Kosti se budují do třicítky a pak je potřeba je udržet — hlavně když začne klesat estrogen.', note: 'Nejdřív strava. Velké dávky rozdělte do dne, vstřebají se lépe.' },
+      cs: { name: 'Vápník', blurb: 'Kosti se budují do třicítky a pak je potřeba je udržet — hlavně když začne klesat estrogen.', note: 'Nejdřív strava. Velké dávky rozděl do dne, vstřebají se lépe.' },
       en: { name: 'Calcium', blurb: 'Bone is built before 30 and then needs keeping — especially as estrogen falls.', note: 'Food first. Split large doses across the day.' } },
 
     { id: 'vitamin-c', art: 'immunity', key: 'immunity', tier: 'support', when: 'any', food: 'any', ev: 3,
@@ -235,19 +235,19 @@
     { id: 'iodine', art: 'hormonal', key: 'hormonal', tier: 'support', when: 'morning', food: 'any', ev: 3,
       d: { v: '150–220', u: 'µg', per: 'daily' },
       topics: ['preconception','pregnancy','hormonal','thyroid'],
-      cs: { name: 'Jód', blurb: 'Štítná žláza ho potřebuje, aby vyrobila hormony. V těhotenství řídí vývoj mozku dítěte.', note: 'Málo i moc škodí stejně — nekombinujte více zdrojů najednou.' },
+      cs: { name: 'Jód', blurb: 'Štítná žláza ho potřebuje, aby vyrobila hormony. V těhotenství řídí vývoj mozku dítěte.', note: 'Málo i moc škodí stejně — nekombinuj více zdrojů najednou.' },
       en: { name: 'Iodine', blurb: 'The thyroid needs it to make hormones. In pregnancy it drives fetal brain development.', note: 'Too little and too much both harm — do not stack sources.' } },
 
     { id: 'choline', art: 'reproductive', key: 'pregnancy', tier: 'support', when: 'any', food: 'with', ev: 2,
       d: { v: '450', u: 'mg', per: 'daily' },
       topics: ['pregnancy','preconception','nerves'],
-      cs: { name: 'Cholin', blurb: 'Stavební kámen mozku miminka a jedna z nejčastěji chybějících živin v těhotenství.', note: 'Ve stravě ho nejvíc najdete ve vejcích.' },
+      cs: { name: 'Cholin', blurb: 'Stavební kámen mozku miminka a jedna z nejčastěji chybějících živin v těhotenství.', note: 'Ve stravě ho nejvíc najdeš ve vejcích.' },
       en: { name: 'Choline', blurb: 'A building block of the baby\'s brain and one of the most missed nutrients in pregnancy.', note: 'Eggs are the richest food source.' } },
 
     { id: 'k2', art: 'bone', key: 'bone', tier: 'support', when: 'any', food: 'with', ev: 2,
       d: { v: '90–120', u: 'µg', per: 'daily' },
       topics: ['peri','meno','bone','heart','poi'],
-      cs: { name: 'Vitamin K2', blurb: 'Pomáhá poslat vápník do kostí místo do cév. Dobře se doplňuje s vitaminem D.', note: 'Pokud berete léky na ředění krve, nejdřív se zeptejte lékaře.' },
+      cs: { name: 'Vitamin K2', blurb: 'Pomáhá poslat vápník do kostí místo do cév. Dobře se doplňuje s vitaminem D.', note: 'Pokud bereš léky na ředění krve, nejdřív se zeptej lékaře.' },
       en: { name: 'Vitamin K2', blurb: 'Helps send calcium into bone instead of arteries. Pairs well with vitamin D.', note: 'Ask your doctor first if you take blood thinners.' } },
 
     { id: 'collagen', art: 'skin', key: 'skin', tier: 'support', when: 'any', food: 'any', ev: 2,
@@ -265,7 +265,7 @@
     { id: 'probiotics', art: 'gut', key: 'gut', tier: 'support', when: 'morning', food: 'empty', ev: 2,
       d: { v: '1–20', u: 'mld. CFU', per: 'daily' },
       topics: ['pregnancy','postpartum','adult25','gut','immunity','skin','endo','acne'],
-      cs: { name: 'Probiotika', blurb: 'Podpora střevní rovnováhy a se správnými kmeny i poševního mikrobiomu.', note: 'Důležitější než počet bakterií je konkrétní kmen — hledejte ten zkoumaný pro váš cíl.' },
+      cs: { name: 'Probiotika', blurb: 'Podpora střevní rovnováhy a se správnými kmeny i poševního mikrobiomu.', note: 'Důležitější než počet bakterií je konkrétní kmen — hledej ten zkoumaný pro tvůj cíl.' },
       en: { name: 'Probiotics', blurb: 'Support gut balance and, with the right strains, the vaginal microbiome.', note: 'The strain matters more than the count — look for one studied for your goal.' } },
 
     { id: 'coq10', art: 'energy', key: 'energy', tier: 'support', when: 'morning', food: 'with', ev: 2,
@@ -277,7 +277,7 @@
     { id: 'selenium', art: 'hormonal', key: 'hormonal', tier: 'support', when: 'any', food: 'with', ev: 2,
       d: { v: '55–70', u: 'µg', per: 'daily' },
       topics: ['pregnancy','peri','hormonal','immunity','thyroid'],
-      cs: { name: 'Selen', blurb: 'Štítná žláza ho potřebuje, aby svůj hormon přepnula do aktivní formy.', note: 'Bezpečné rozmezí je úzké — nekombinujte para ořechy a doplněk naráz.' },
+      cs: { name: 'Selen', blurb: 'Štítná žláza ho potřebuje, aby svůj hormon přepnula do aktivní formy.', note: 'Bezpečné rozmezí je úzké — nekombinuj para ořechy a doplněk naráz.' },
       en: { name: 'Selenium', blurb: 'The thyroid needs it to switch its hormone into the active form.', note: 'The safe range is narrow — do not stack Brazil nuts with a supplement.' } },
 
     { id: 'inositol', art: 'reproductive', key: 'cycle', tier: 'support', when: 'morning', food: 'any', ev: 2,
@@ -295,7 +295,7 @@
     { id: 'melatonin', art: 'sleep', key: 'sleep', tier: 'support', when: 'evening', food: 'any', ev: 3,
       d: { v: '0,5–3', u: 'mg', per: 'beforeBed' },
       topics: ['adult25','peri','meno','sleep'],
-      cs: { name: 'Melatonin', blurb: 'Krátkodobá pomoc s usínáním, když noc ruší návaly nebo myšlenky na plný plyn.', note: 'Začněte tou nejnižší dávkou. Ranní malátnost znamená, že je jí moc.' },
+      cs: { name: 'Melatonin', blurb: 'Krátkodobá pomoc s usínáním, když noc ruší návaly nebo myšlenky na plný plyn.', note: 'Začni tou nejnižší dávkou. Ranní malátnost znamená, že je jí moc.' },
       en: { name: 'Melatonin', blurb: 'Short-term help falling asleep when flashes or racing thoughts break the night.', note: 'Start at the lowest dose. Morning grogginess means it is too much.' } },
 
     { id: 'reishi', art: 'adaptogens', key: 'mushrooms', tier: 'adapto', when: 'evening', food: 'any', ev: 2,
@@ -313,7 +313,7 @@
     { id: 'cordyceps', art: 'adaptogens', key: 'mushrooms', tier: 'adapto', when: 'morning', food: 'any', ev: 2,
       d: { v: '1–3', u: 'g extraktu', per: 'daily' },
       topics: ['mushrooms','energy','hiit','recovery','adaptogens','mito'],
-      cs: { name: 'Cordyceps', blurb: 'V TCM houba na „doplnění plic a ledvin". Dnes se zkoumá pro využití kyslíku a vytrvalostní výkon.', note: 'Kupujte CS-4 nebo militaris — divoký cordyceps sinensis je extrémně drahý a často falšovaný. Ne večer, může budit.' },
+      cs: { name: 'Cordyceps', blurb: 'V TCM houba na „doplnění plic a ledvin". Dnes se zkoumá pro využití kyslíku a vytrvalostní výkon.', note: 'Kupuj CS-4 nebo militaris — divoký cordyceps sinensis je extrémně drahý a často falšovaný. Ne večer, může budit.' },
       en: { name: 'Cordyceps', blurb: 'In Chinese medicine a mushroom to "tonify lung and kidney". Studied now for oxygen use and endurance.', note: 'Buy CS-4 or militaris — wild cordyceps sinensis is extremely expensive and often faked. Not in the evening, it can keep you up.' } },
 
     { id: 'tremella', art: 'adaptogens', key: 'mushrooms', tier: 'adapto', when: 'any', food: 'any', ev: 1,
@@ -343,7 +343,7 @@
     { id: 'maitake', art: 'adaptogens', key: 'mushrooms', tier: 'adapto', when: 'morning', food: 'any', ev: 2,
       d: { v: '1–3', u: 'g extraktu', per: 'daily' },
       topics: ['mushrooms','immunity','pcos','hormonal','adaptogens'],
-      cs: { name: 'Maitake', blurb: 'Houba zvaná „tančící" — podle radosti sběračů, kteří ji našli. Její D-frakce se zkoumá pro imunitu a u PCOS pro podporu ovulace.', note: 'Může snižovat krevní cukr — při cukrovce nebo lécích na glykémii konzultujte s lékařem.' },
+      cs: { name: 'Maitake', blurb: 'Houba zvaná „tančící" — podle radosti sběračů, kteří ji našli. Její D-frakce se zkoumá pro imunitu a u PCOS pro podporu ovulace.', note: 'Může snižovat krevní cukr — při cukrovce nebo lécích na glykémii konzultuj s lékařem.' },
       en: { name: 'Maitake', blurb: 'The "dancing mushroom", named for the joy of those who found it. Its D-fraction is studied for immunity and, in PCOS, for ovulation.', note: 'It can lower blood sugar — check with a doctor if you are diabetic or on glucose medication.' } },
 
     { id: 'poria', art: 'adaptogens', key: 'mushrooms', tier: 'adapto', when: 'evening', food: 'any', ev: 1,
@@ -397,7 +397,7 @@
     { id: 'saffron', art: 'herbsCalm', key: 'herbsCalm', tier: 'herb', when: 'any', food: 'any', ev: 2,
       d: { v: '30', u: 'mg', per: 'daily' },
       topics: ['cycle','mind','stress','herbsCalm','hormonal'],
-      cs: { name: 'Šafrán', blurb: 'Bylina s překvapivě slušnými daty na PMS a menstruační bolest — a zároveň jedna z nejdražších na světě.', note: 'Kvůli ceně se často falšuje. Kupujte standardizovaný extrakt od ověřeného výrobce.' },
+      cs: { name: 'Šafrán', blurb: 'Bylina s překvapivě slušnými daty na PMS a menstruační bolest — a zároveň jedna z nejdražších na světě.', note: 'Kvůli ceně se často falšuje. Kupuj standardizovaný extrakt od ověřeného výrobce.' },
       en: { name: 'Saffron', blurb: 'A herb with surprisingly decent data for PMS and period pain — and the priciest spice on earth.', note: 'Widely adulterated because of the price. Buy a standardised extract from a reputable source.' } },
 
     { id: 'nac', art: 'immunity', key: 'hormonal', tier: 'support', when: 'morning', food: 'empty', ev: 2,
@@ -433,7 +433,7 @@
     { id: 'ashwagandha', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'evening', food: 'with', ev: 2,
       d: { v: '300–600', u: 'mg', per: 'daily' },
       topics: ['adult25','peri','stress','mind','sleep','adaptogens','recovery'],
-      cs: { name: 'Ashwagandha', blurb: 'Bylina zkoumaná pro odolnost vůči stresu a klidnější hladinu kortizolu.', note: 'Může tlumit — zkuste nejdřív večerní dávku. V těhotenství se jí vyhněte.' },
+      cs: { name: 'Ashwagandha', blurb: 'Bylina zkoumaná pro odolnost vůči stresu a klidnější hladinu kortizolu.', note: 'Může tlumit — zkus nejdřív večerní dávku. V těhotenství se jí vyhni.' },
       en: { name: 'Ashwagandha', blurb: 'A herb studied for stress resilience and calmer cortisol.', note: 'Can be sedating — try an evening dose first. Avoid in pregnancy.' } },
 
     { id: 'rhodiola', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'morning', food: 'empty', ev: 2,
@@ -451,25 +451,25 @@
     { id: 'vitex', art: 'herbsHormone', key: 'herbsHormone', tier: 'herb', when: 'morning', food: 'empty', ev: 2,
       d: { v: '20–40', u: 'mg', per: 'daily' },
       topics: ['cycle','preconception','adult25','peri','hormonal','herbsHormone'],
-      cs: { name: 'Vitex (drmek)', blurb: 'Tradičně užívaný na zmírnění PMS a nepravidelný cyklus.', note: 'Ovlivňuje hormony — nekombinujte s antikoncepcí ani léky na plodnost bez lékaře.' },
+      cs: { name: 'Vitex (drmek)', blurb: 'Tradičně užívaný na zmírnění PMS a nepravidelný cyklus.', note: 'Ovlivňuje hormony — nekombinuj s antikoncepcí ani léky na plodnost bez lékaře.' },
       en: { name: 'Vitex (chasteberry)', blurb: 'Traditionally used for PMS and an irregular cycle.', note: 'Acts on hormones — not with contraception or fertility medication unsupervised.' } },
 
     { id: 'black-cohosh', art: 'herbsHormone', key: 'herbsHormone', tier: 'herb', when: 'any', food: 'with', ev: 2,
       d: { v: '20–40', u: 'mg', per: 'daily' },
       topics: ['peri','meno','hormonal','herbsHormone','sleep','poi'],
-      cs: { name: 'Ploštičník', blurb: 'Jedna z nejvíc prozkoumaných bylin na návaly horka a noční pocení.', note: 'Při potížích s játry se nejdřív zeptejte lékaře. Účinek přichází za 4–8 týdnů.' },
+      cs: { name: 'Ploštičník', blurb: 'Jedna z nejvíc prozkoumaných bylin na návaly horka a noční pocení.', note: 'Při potížích s játry se nejdřív zeptej lékaře. Účinek přichází za 4–8 týdnů.' },
       en: { name: 'Black cohosh', blurb: 'One of the most studied herbs for hot flashes and night sweats.', note: 'Ask a doctor first with liver issues. Effects take 4–8 weeks.' } },
 
     { id: 'sage', art: 'herbsCalm', key: 'herbsCalm', tier: 'herb', when: 'any', food: 'with', ev: 1,
       d: { v: '280–340', u: 'mg', per: 'daily' },
       topics: ['herbsCalm','meno','peri','hormonal','sleep'],
-      cs: { name: 'Šalvěj', blurb: 'Tradičně užívaná na noční pocení a návaly.', note: 'Držte se standardizovaných extraktů, ne silic ve velkém.' },
+      cs: { name: 'Šalvěj', blurb: 'Tradičně užívaná na noční pocení a návaly.', note: 'Drž se standardizovaných extraktů, ne silic ve velkém.' },
       en: { name: 'Sage', blurb: 'Traditionally used for night sweats and flashes.', note: 'Stick to standardised extracts rather than large amounts of the oil.' } },
 
     { id: 'epo', art: 'herbsHormone', key: 'herbsHormone', tier: 'herb', when: 'any', food: 'with', ev: 1,
       d: { v: '500–1 300', u: 'mg', per: 'daily' },
       topics: ['peri','meno','cycle','hormonal','herbsHormone'],
-      cs: { name: 'Pupalkový olej', blurb: 'Tradičně užívaný na citlivá prsa a návaly v perimenopauze.', note: 'Důkazy jsou smíšené — berte ho jako jemnou možnost, ne jistotu.' },
+      cs: { name: 'Pupalkový olej', blurb: 'Tradičně užívaný na citlivá prsa a návaly v perimenopauze.', note: 'Důkazy jsou smíšené — ber ho jako jemnou možnost, ne jistotu.' },
       en: { name: 'Evening primrose', blurb: 'Traditionally used for breast tenderness and flashes in perimenopause.', note: 'Evidence is mixed — a gentle option, not a certainty.' } },
 
     { id: 'red-clover', art: 'herbsHormone', key: 'herbsHormone', tier: 'herb', when: 'any', food: 'with', ev: 1,
@@ -481,13 +481,13 @@
     { id: 'shatavari', art: 'herbsHormone', key: 'adaptogens', tier: 'adapto', when: 'any', food: 'with', ev: 1,
       d: { v: '500–1 000', u: 'mg', per: 'daily' },
       topics: ['adaptogens','herbsHormone','hormonal','postpartum','peri','cycle'],
-      cs: { name: 'Shatavari', blurb: 'Ájurvédská bylina tradičně užívaná pro hormonální rovnováhu a laktaci.', note: 'Důkazů je zatím málo. V těhotenství a při hormonální léčbě se poraďte.' },
+      cs: { name: 'Shatavari', blurb: 'Ájurvédská bylina tradičně užívaná pro hormonální rovnováhu a laktaci.', note: 'Důkazů je zatím málo. V těhotenství a při hormonální léčbě se poraď.' },
       en: { name: 'Shatavari', blurb: 'An Ayurvedic herb traditionally used for hormone balance and lactation.', note: 'Evidence is thin. Check with a doctor in pregnancy or on hormone treatment.' } },
 
     { id: 'amalaki', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'morning', food: 'any', ev: 1,
       d: { v: '1–3', u: 'g', per: 'daily' },
       topics: ['adaptogens','skin','immunity','hair','heart'],
-      cs: { name: 'Amalaki (amla)', blurb: 'Indický angrešt a jeden z nejbohatších přírodních zdrojů vitaminu C. V ájurvédě patří mezi rasájany — byliny pro dlouhý život.', note: 'Působí mírně projímavě, začněte menší dávkou. Vitamin C je v něm navázaný na polyfenoly, takže se uvolňuje pomaleji než z tablety.' },
+      cs: { name: 'Amalaki (amla)', blurb: 'Indický angrešt a jeden z nejbohatších přírodních zdrojů vitaminu C. V ájurvédě patří mezi rasájany — byliny pro dlouhý život.', note: 'Působí mírně projímavě, začni menší dávkou. Vitamin C je v něm navázaný na polyfenoly, takže se uvolňuje pomaleji než z tablety.' },
       en: { name: 'Amalaki (amla)', blurb: 'Indian gooseberry and one of the richest natural sources of vitamin C. In Ayurveda it is a rasayana — a herb for long life.', note: 'Mildly laxative, so start small. Its vitamin C is bound to polyphenols and releases more slowly than a tablet.' } },
 
     { id: 'eleuthero', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'morning', food: 'any', ev: 2,
@@ -505,37 +505,37 @@
     { id: 'tulsi', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'any', food: 'any', ev: 2,
       d: { v: '300–600', u: 'mg', per: 'daily' },
       topics: ['adaptogens','stress','mind','immunity','sleep'],
-      cs: { name: 'Tulsi (bazalka posvátná)', blurb: 'Nejjemnější z adaptogenů — dá se pít jako každodenní čaj. Tradičně se používá na neklidnou hlavu.', note: 'Mírně ředí krev. Před plánovanou operací a při antikoagulanciích ji vysaďte po domluvě s lékařem.' },
+      cs: { name: 'Tulsi (bazalka posvátná)', blurb: 'Nejjemnější z adaptogenů — dá se pít jako každodenní čaj. Tradičně se používá na neklidnou hlavu.', note: 'Mírně ředí krev. Před plánovanou operací a při antikoagulanciích ji vysaď po domluvě s lékařem.' },
       en: { name: 'Tulsi (holy basil)', blurb: 'The gentlest of the adaptogens — mild enough to drink as a daily tea. Traditionally used for a restless mind.', note: 'Mildly blood-thinning. Stop before planned surgery and check with a doctor if you take anticoagulants.' } },
 
     { id: 'licorice', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'morning', food: 'any', ev: 2,
       d: { v: '380–760', u: 'mg', per: 'daily' },
       topics: ['adaptogens','gut','stress','immunity'],
-      cs: { name: 'Lékořice', blurb: 'V čínské medicíně se přidává do většiny receptur, aby sladila jejich účinek. Podporuje sliznice a nadledviny.', note: 'Glycyrrhizin zvyšuje krevní tlak a snižuje draslík. Déle než pár týdnů nebo při vysokém tlaku užívejte jen formu DGL, kde je odstraněný.' },
+      cs: { name: 'Lékořice', blurb: 'V čínské medicíně se přidává do většiny receptur, aby sladila jejich účinek. Podporuje sliznice a nadledviny.', note: 'Glycyrrhizin zvyšuje krevní tlak a snižuje draslík. Déle než pár týdnů nebo při vysokém tlaku užívej jen formu DGL, kde je odstraněný.' },
       en: { name: 'Licorice', blurb: 'In Chinese medicine it goes into most formulas to harmonise them. It supports mucous membranes and the adrenals.', note: 'Glycyrrhizin raises blood pressure and lowers potassium. Beyond a few weeks, or with high blood pressure, use the DGL form with it removed.' } },
 
     { id: 'schisandra', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'morning', food: 'with', ev: 2,
       d: { v: '500–1 000', u: 'mg', per: 'daily' },
       topics: ['adaptogens','mind','energy','skin','hormonal'],
-      cs: { name: 'Klanopraška čínská', blurb: 'Plod pěti chutí — sladké, kyselé, hořké, ostré i slané. V Číně bylina pro jasnou hlavu a pevnou pleť.', note: 'Při refluxu může dráždit žaludek. Ovlivňuje jaterní enzymy, takže při více lécích najednou se poraďte.' },
+      cs: { name: 'Klanopraška čínská', blurb: 'Plod pěti chutí — sladké, kyselé, hořké, ostré i slané. V Číně bylina pro jasnou hlavu a pevnou pleť.', note: 'Při refluxu může dráždit žaludek. Ovlivňuje jaterní enzymy, takže při více lécích najednou se poraď.' },
       en: { name: 'Schisandra', blurb: 'The five-flavour berry — sweet, sour, bitter, pungent and salty. In China a herb for a clear head and firm skin.', note: 'Can irritate the stomach in reflux. It affects liver enzymes, so check if you take several medicines.' } },
 
     { id: 'shilajit', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'morning', food: 'any', ev: 1,
       d: { v: '250–500', u: 'mg', per: 'daily' },
       topics: ['adaptogens','energy','mito','hiit'],
-      cs: { name: 'Shilajit (mumio)', blurb: 'Pryskyřičná hmota, která v létě vytéká z himálajských skal. Bohatá na fulvovou kyselinu a stopové prvky.', note: 'Kvalita se liší nejvíc ze všech doplňků na trhu — levné produkty bývají kontaminované těžkými kovy. Kupujte jen s laboratorním rozborem.' },
+      cs: { name: 'Shilajit (mumio)', blurb: 'Pryskyřičná hmota, která v létě vytéká z himálajských skal. Bohatá na fulvovou kyselinu a stopové prvky.', note: 'Kvalita se liší nejvíc ze všech doplňků na trhu — levné produkty bývají kontaminované těžkými kovy. Kupuj jen s laboratorním rozborem.' },
       en: { name: 'Shilajit', blurb: 'A resinous substance that seeps from Himalayan rock in summer. Rich in fulvic acid and trace minerals.', note: 'Quality varies more than with almost any other supplement — cheap products are often contaminated with heavy metals. Buy only with a lab report.' } },
 
     { id: 'he-shou-wu', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'any', food: 'any', ev: 1,
       d: { v: '1–3', u: 'g', per: 'daily' },
       topics: ['adaptogens','hair','skin','mind'],
-      cs: { name: 'He shou wu (fo-ti)', blurb: 'Čínský kořen dlouhověkosti. Tradičně se spojuje s vlasy a jejich barvou.', note: 'Ve vyšších dávkách a dlouhodobě může poškodit játra — vodný extrakt víc než alkoholový. Při jaterním onemocnění ho neužívejte.' },
+      cs: { name: 'He shou wu (fo-ti)', blurb: 'Čínský kořen dlouhověkosti. Tradičně se spojuje s vlasy a jejich barvou.', note: 'Ve vyšších dávkách a dlouhodobě může poškodit játra — vodný extrakt víc než alkoholový. Při jaterním onemocnění ho neužívej.' },
       en: { name: 'He shou wu (fo-ti)', blurb: 'The Chinese root of longevity, traditionally linked with hair and its colour.', note: 'In higher doses and long term it can damage the liver — the water extract more than the alcohol one. Avoid with liver disease.' } },
 
     { id: 'guduchi', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'any', food: 'any', ev: 1,
       d: { v: '300–600', u: 'mg', per: 'daily' },
       topics: ['adaptogens','immunity','gut','skin'],
-      cs: { name: 'Guduchi', blurb: 'Ájurvédská liána, používaná hlavně na imunitu a játra. V textech se jí říká „ta, která chrání tělo".', note: 'Ve větších dávkách zácpa. Při autoimunitním onemocnění se poraďte — imunitu spíš rozbíhá, než tlumí.' },
+      cs: { name: 'Guduchi', blurb: 'Ájurvédská liána, používaná hlavně na imunitu a játra. V textech se jí říká „ta, která chrání tělo".', note: 'Ve větších dávkách zácpa. Při autoimunitním onemocnění se poraď — imunitu spíš rozbíhá, než tlumí.' },
       en: { name: 'Guduchi', blurb: 'An Ayurvedic vine used mainly for immunity and the liver. The texts call it "the one that protects the body".', note: 'Larger doses constipate. Check first with an autoimmune condition — it tends to rev the immune system rather than calm it.' } },
 
     { id: 'astragalus', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'any', food: 'any', ev: 2,
@@ -547,7 +547,7 @@
     { id: 'mucuna', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'morning', food: 'empty', ev: 2,
       d: { v: '300–500', u: 'mg', per: 'daily' },
       topics: ['adaptogens','mind','nerves','stress'],
-      cs: { name: 'Mucuna (sametové boby)', blurb: 'Semena s přirozeným obsahem L-dopy, tedy přímého předstupně dopaminu.', note: 'Není to jemná bylina — zasahuje přímo do dopaminu. Nekombinujte ji s antidepresivy ani s léky na Parkinsonovu chorobu bez lékaře.' },
+      cs: { name: 'Mucuna (sametové boby)', blurb: 'Semena s přirozeným obsahem L-dopy, tedy přímého předstupně dopaminu.', note: 'Není to jemná bylina — zasahuje přímo do dopaminu. Nekombinuj ji s antidepresivy ani s léky na Parkinsonovu chorobu bez lékaře.' },
       en: { name: 'Mucuna (velvet bean)', blurb: 'Seeds naturally high in L-dopa, the direct precursor to dopamine.', note: 'Not a gentle herb — it acts straight on dopamine. Do not combine with antidepressants or Parkinson’s medication without a doctor.' } },
 
     { id: 'jiaogulan', art: 'adaptogens', key: 'adaptogens', tier: 'adapto', when: 'any', food: 'any', ev: 1,
@@ -568,14 +568,14 @@
             need: 'Replace iron, calm the cramps.' } },
     { id: 'follicular', color: 'var(--teal)', days: [6, 13], items: ['protein', 'creatine', 'b12', 'zinc', 'probiotics'],
       cs: { name: 'Folikulární fáze', season: 'Vnitřní jaro',
-            body: 'Estrogen stoupá a s ním energie, nálada i chuť zkoušet nové věci. Tělo teď nejlépe snáší zátěž a rychleji se z ní vzpamatuje, takže je to nejlepší okno pro silový trénink. Vyšší estrogen zlepšuje citlivost na inzulin, sacharidy proto zpracujete lépe než ve druhé polovině. Roste i tvorba kolagenu a pleť bývá pevnější.',
+            body: 'Estrogen stoupá a s ním energie, nálada i chuť zkoušet nové věci. Tělo teď nejlépe snáší zátěž a rychleji se z ní vzpamatuje, takže je to nejlepší okno pro silový trénink. Vyšší estrogen zlepšuje citlivost na inzulin, sacharidy proto zpracuješ lépe než ve druhé polovině. Roste i tvorba kolagenu a pleť bývá pevnější.',
             need: 'Stavět sílu, podpořit energii.' },
       en: { name: 'Follicular phase', season: 'Inner spring',
             body: 'Estrogen rises and energy, mood and appetite for new things come with it. Your body handles load best now and recovers faster, making it the best window for strength work. Higher estrogen improves insulin sensitivity, so you handle carbohydrates better than in the second half. Collagen production rises too and skin tends to look firmer.',
             need: 'Build strength, fuel energy.' } },
     { id: 'ovulation', color: 'var(--gold)', days: [14, 16], items: ['electrolytes', 'creatine', 'vitamin-c', 'omega-3', 'coq10'],
       cs: { name: 'Ovulace', season: 'Vnitřní léto',
-            body: 'Estrogen vrcholí a krátce po něm stoupá testosteron, odtud nejvíc síly a chuti být mezi lidmi. Tělesná teplota po ovulaci stoupne zhruba o půl stupně a drží se až do menstruace. Víc se potíte, takže rychleji ztrácíte sodík i hořčík. Vazy jsou vlivem estrogenu volnější, což mírně zvyšuje riziko úrazu.',
+            body: 'Estrogen vrcholí a krátce po něm stoupá testosteron, odtud nejvíc síly a chuti být mezi lidmi. Tělesná teplota po ovulaci stoupne zhruba o půl stupně a drží se až do menstruace. Víc se potíš, takže rychleji ztrácíš sodík i hořčík. Vazy jsou vlivem estrogenu volnější, což mírně zvyšuje riziko úrazu.',
             need: 'Udržet výkon a hydrataci.' },
       en: { name: 'Ovulation', season: 'Inner summer',
             body: 'Estrogen peaks and testosterone rises just after, hence the most strength and appetite for company. Body temperature climbs about half a degree after ovulation and stays there until your period. You sweat more, so sodium and magnesium leave faster. Ligaments are looser under estrogen, which slightly raises injury risk.',
@@ -678,7 +678,7 @@
     'vitamin-d3': {
       cs: { clinical: 'Při nízké hladině doplnění snižuje riziko zlomenin a infekcí dýchacích cest. U žen, které mají dost, už přínos mizí.',
             biohack: 'Cílí se na hladinu 25-OH-D mezi 75 a 125 nmol/l, tedy výš než laboratorní norma. Kombinuje se s K2 a hořčíkem, bez kterých se vitamin D špatně aktivuje. Rhonda Patrick patří k těm, kdo hladinu měří dvakrát ročně a dávku podle ní upravují.',
-            folk: 'Dětem se dával rybí tuk a dospělým se říkalo „choďte na slunce". Obojí mířilo na totéž. V severských zemích se lžíce tresčího oleje podávala povinně ve školách ještě v polovině minulého století.' },
+            folk: 'Dětem se dával rybí tuk a dospělým se říkalo „choď na slunce". Obojí mířilo na totéž. V severských zemích se lžíce tresčího oleje podávala povinně ve školách ještě v polovině minulého století.' },
       en: { clinical: 'When levels are low, supplementing lowers fracture and respiratory infection risk. If you are already sufficient, the benefit fades.',
             biohack: 'The target is a 25-OH-D level between 75 and 125 nmol/l, higher than the lab reference. It is paired with K2 and magnesium, without which D activates poorly. Rhonda Patrick is among those who test twice a year and adjust the dose to the result.',
             folk: 'Children got cod liver oil and adults were told to go out in the sun. Both aimed at the same thing. In Nordic countries a spoon of cod liver oil was still handed out in schools in the mid twentieth century.' } },
@@ -894,7 +894,7 @@
             folk: 'Native peoples used it on skin and swelling — hence the name king\'s cure-all.' } },
     'red-clover': {
       cs: { clinical: 'Metaanalýzy ukazují mírné snížení návalů, efekt je ale blízko placebu.',
-            biohack: 'Sleduje se, jestli vaše střevní bakterie umí izoflavony přeměnit na equol — ne každá to umí.',
+            biohack: 'Sleduje se, jestli tvoje střevní bakterie umí izoflavony přeměnit na equol — ne každá to umí.',
             folk: 'Červený jetel se vařil jako čaj „na čištění krve" a na kožní potíže.' },
       en: { clinical: 'Meta-analyses show a mild drop in flashes, though the effect sits close to placebo.',
             biohack: 'Whether your gut bacteria convert isoflavones into equol is the interesting part — not everyone\'s do.',
@@ -1174,7 +1174,7 @@
   /* ═══ guide questions ═══ */
   const QUESTIONS = [
     { id: 'age', type: 'one',
-      cs: { q: 'Kolik vám je?', hint: 'V každém věku tělo potřebuje něco jiného.' },
+      cs: { q: 'Kolik ti je?', hint: 'V každém věku tělo potřebuje něco jiného.' },
       en: { q: 'How old are you?', hint: 'Needs change with age. That is all.' },
       options: [
         { id: 'a1', art: 'teens', c: 'var(--gold)', topics: ['teens'], cs: '13–24', en: '13–24' },
@@ -1183,7 +1183,7 @@
         { id: 'a4', art: 'meno', c: 'var(--plum)', topics: ['meno'], cs: '50 a víc', en: '50 and over' }
       ] },
     { id: 'phase', type: 'one',
-      cs: { q: 'Je něco z tohohle zrovna vaše téma?', hint: 'Pokud ne, klidně vyberte poslední možnost.' },
+      cs: { q: 'Je něco z tohohle zrovna tvoje téma?', hint: 'Pokud ne, klidně vyber poslední možnost.' },
       en: { q: 'Is any of this where you are right now?', hint: 'If not, just pick the last option.' },
       options: [
         { id: 'p1', art: 'cycle', c: 'var(--garnet)', topics: ['cycle'], cs: 'Náročný cyklus, PMS', en: 'Tough cycle, PMS' },
@@ -1193,7 +1193,7 @@
         { id: 'p5', art: 'none', c: 'var(--plum)', topics: [], cs: 'Nic z toho', en: 'None of these' }
       ] },
     { id: 'move', type: 'one',
-      cs: { q: 'Jak se teď hýbete?', hint: 'Žádná odpověď není lepší než jiná.' },
+      cs: { q: 'Jak se teď hýbeš?', hint: 'Žádná odpověď není lepší než jiná.' },
       en: { q: 'How do you move these days?', hint: 'No answer here is better than another.' },
       options: [
         { id: 'm1', art: 'calm', c: 'var(--moss)', topics: [], cs: 'Spíš v klidu', en: 'Mostly resting' },
@@ -1202,7 +1202,7 @@
         { id: 'm4', art: 'hiit', c: 'var(--clay)', topics: ['hiit','energy'], cs: 'Běh, HIIT', en: 'Running, HIIT' }
       ] },
     { id: 'care', type: 'many', max: 3,
-      cs: { q: 'Co by vám teď nejvíc pomohlo?', hint: 'Vyberte až tři.' },
+      cs: { q: 'Co by ti teď nejvíc pomohlo?', hint: 'Vyber až tři.' },
       en: { q: 'What would help you most right now?', hint: 'Pick up to three.' },
       options: [
         { id: 'c1', art: 'energy', c: 'var(--gold)', topics: ['energy'], cs: 'Mít víc energie', en: 'More energy' },
@@ -1215,7 +1215,7 @@
         { id: 'c8', art: 'immunity', c: 'var(--moss)', topics: ['immunity'], cs: 'Méně nemocí', en: 'Fewer colds' }
       ] },
     { id: 'food', type: 'one',
-      cs: { q: 'A jak to máte s jídlem?', hint: 'Z rostlin se některé látky doplňují hůř.' },
+      cs: { q: 'A jak to máš s jídlem?', hint: 'Z rostlin se některé látky doplňují hůř.' },
       en: { q: 'And how do you eat?', hint: 'Some things are harder to get from plants.' },
       options: [
         { id: 'f1', art: 'plate', c: 'var(--gold)', topics: [], boost: {}, cs: 'Jím všechno', en: 'I eat everything' },
@@ -1238,7 +1238,7 @@
       feelsLabel: 'Co teď řešíš?',
       feelsSub: 'U každého tématu najdeš, co se v těle děje a které živiny ti v tom pomůžou.',
       worldsLabel: 'Šest oblastí, kde hledat',
-      worldsSub: 'V každé oblasti najdete témata a k nim živiny, které s nimi souvisí.',
+      worldsSub: 'V každé oblasti najdeš témata a k nim živiny, které s nimi souvisí.',
       back: 'Zpět',
       next: 'Dál',
       more: 'Další',
@@ -1248,20 +1248,20 @@
       seePlan: 'Ukázat, co mi může chybět',
       showAll: 'Zobrazit vše',
       planTitle: 'Na co se zaměřit',
-      planSub: 'Podle toho, co jste o sobě řekla. Není to diagnóza, jen dobré místo, kde začít.',
-      planNote: 'Berte to jako vodítko, ne jako doporučení lékaře. Než něco začnete brát, probereme to radši s lékařem nebo lékárnicí — obzvlášť v těhotenství, při kojení nebo když už nějaké léky berete.',
+      planSub: 'Podle toho, co jsi o sobě řekla. Není to diagnóza, jen dobré místo, kde začít.',
+      planNote: 'Ber to jako vodítko, ne jako doporučení lékaře. Než něco začneš brát, probereme to radši s lékařem nebo lékárnicí — obzvlášť v těhotenství, při kojení nebo když už nějaké léky bereš.',
       planAgain: 'Odpovědět znovu',
       planBrowse: 'Prohlédnout celý průvodce',
-      planFirst: 'Základ pro vás',
+      planFirst: 'Základ pro tě',
       planFirstSub: 'Živiny, u kterých bývá nedostatek nejčastější.',
-      planThen: 'Podle toho, co jste zmínila',
-      planThenSub: 'Vybrané podle toho, co jste o sobě napsala.',
+      planThen: 'Podle toho, co jsi zmínila',
+      planThenSub: 'Vybrané podle toho, co jsi o sobě napsala.',
       planHerbs: 'Byliny, které k tomu sedí',
       planHerbsSub: 'Rostlinná podpora — nastupuje pomaleji než živiny.',
       planAdapto: 'Adaptogeny a houby k tomu',
       planAdaptoSub: 'Uplatní se hlavně tam, kde je dlouhodobá zátěž nebo únava.',
-      yourAnswers: 'Vaše odpovědi',
-      because: 'Protože jste zmínila:',
+      yourAnswers: 'Tvoje odpovědi',
+      because: 'Protože jsi zmínila:',
       tierCore: 'Základní živiny',
       tierCoreSub: 'Tělo je potřebuje každý den a z běžného jídelníčku jich často tolik nedostane.',
       tierSupport: 'Cílená podpora',
@@ -1273,16 +1273,16 @@
       searchTitle: 'Výsledky',
       searchSub: 'Prohledáváme všechna témata najednou.',
       savedTitle: 'Můj seznam',
-      savedSub: 'Co jste si odložila na později.',
+      savedSub: 'Co sis odložila na později.',
       savedLabel: 'Můj seznam',
       emptyTitle: 'Na tohle slovo nic nemáme.',
-      emptySub: 'Zkuste název živiny (hořčík, jód), potíž (akné, nespavost) nebo období (menopauza).',
+      emptySub: 'Zkus název živiny (hořčík, jód), potíž (akné, nespavost) nebo období (menopauza).',
       showAllConcerns: 'Zobrazit všech 12 témat',
       showLessConcerns: 'Zobrazit méně',
       peekToggle: 'Zobrazit témata',
       peekToggleOpen: 'Skrýt témata',
       sourcesTitle: 'Zdroje',
-      sourcesIntro: 'Klíčové studie, o které se opíráme — rok, typ studie a počet účastníků, ať víte, jak silný důkaz za tvrzením stojí. Klepnutím otevřete záznam na PubMedu. Řazeno od nejnovějších.',
+      sourcesIntro: 'Klíčové studie, o které se opíráme — rok, typ studie a počet účastníků, ať víš, jak silný důkaz za tvrzením stojí. Klepnutím otevřeš záznam na PubMedu. Řazeno od nejnovějších.',
       sourcesStudies: 'Klinické studie a přehledy',
       sourcesPeople: 'Odborníci, na které odkazujeme',
       sourcesBooks: 'Knižní zdroje',
@@ -1290,7 +1290,7 @@
       foodIntro: 'Na 100 g potraviny. Pruh ukazuje, jakou část denní potřeby ({n}) to pokryje.',
       backToSearch: 'Zpět na hledání',
       cycleDay: 'Den',
-      cycleTap: 'Klepněte na kterýkoli den — ukážeme, co se v tu dobu v těle děje.',
+      cycleTap: 'Klepni na kterýkoli den — ukážeme, co se v tu dobu v těle děje.',
       dose: 'Dávkování',
       caution: 'Na co myslet',
       helpsWith: 'Hodí se na',
@@ -1310,7 +1310,7 @@
       sPair: 'Nejlépe s',
       helpsShort: 'Pomáhá s',
       whatLabel: 'Co to v těle dělá',
-      buyLabel: 'Na obalu si ověřte',
+      buyLabel: 'Na obalu si ověř',
       formsLabel: 'Které formy existují a jak je brát',
       mixLabel: 'S čím to brát a s čím ne',
       pregShort_ok: 'Těhotenství OK',
@@ -1336,14 +1336,14 @@
       pFolkSub: 'Jak se to používalo dřív',
       citedLabel: 'Osobní protokoly, ne doporučení',
       cycleDays: 'dní',
-      cycleLenLabel: 'Jak dlouhý je váš cyklus?',
+      cycleLenLabel: 'Jak dlouhý je tvůj cyklus?',
       cycleTitle: 'Měsíční cyklus',
-      cycleSub: 'Čtyři fáze a v každé chce tělo něco jiného. Vyberte, kde zrovna jste.',
+      cycleSub: 'Čtyři fáze a v každé chce tělo něco jiného. Vyber, kde zrovna jsi.',
       cycleWhat: 'Co se v těle děje',
       cycleHelps: 'Co v téhle fázi pomůže',
-      cyclePick: 'Vyberte fázi',
+      cyclePick: 'Vyber fázi',
       topicsIn: 'Témata',
-      disclaimer: 'Tohle je vzdělávací web, ne lékařská rada. Než začnete brát něco nového, promluvte si s lékařem nebo lékárnicí — hlavně v těhotenství, při kojení nebo když už nějaké léky berete.'
+      disclaimer: 'Tohle je vzdělávací web, ne lékařská rada. Než začneš brát něco nového, promluv si s lékařem nebo lékárnicí — hlavně v těhotenství, při kojení nebo když už nějaké léky bereš.'
     },
     en: {
       brand: 'Cyklická',
@@ -1773,7 +1773,7 @@
           { n: 'Triphala', f: 'Trávení a pravidelnost', d: 'Směs amly s haritaki a bibhitaki. Večer, protože působí spíš na střevo.' },
           { n: 'Extrakt na polyfenoly', f: 'Přesnější dávka', d: 'Standardizovaný, bez kyselé chuti. Dražší a méně tradiční.' }
         ],
-        mix: 'Berte ji k jídlu s luštěninami nebo listovou zeleninou — vitamin C v ní několikanásobně zvýší vstřebání rostlinného železa. Nekombinujte ji naopak s vápníkem v jedné dávce.' },
+        mix: 'Ber ji k jídlu s luštěninami nebo listovou zeleninou — vitamin C v ní několikanásobně zvýší vstřebání rostlinného železa. Nekombinuj ji naopak s vápníkem v jedné dávce.' },
       en: {
         intro: 'Amla’s vitamin C is bound to tannins, so it degrades more slowly than a tablet and tolerates heat. The forms differ accordingly.',
         list: [
@@ -1790,7 +1790,7 @@
           { n: 'Tinktura', f: 'Rychlejší nástup', d: 'Alkoholový výluh, kapky pod jazyk. Účinek přijde během desítek minut.' },
           { n: 'Sušený kořen jako odvar', f: 'Tradiční užití', d: 'Nejlevnější, ale dávka se odhaduje hůř. Vaří se 15–20 minut.' }
         ],
-        mix: 'S rhodiolou a klanopraškou tvoří trojici ze sovětského výzkumu výkonnosti — každá zasahuje jinou část stresové reakce. Nekombinujte ho ale se silnými stimulanty ani s ženšenem, oboje působí povzbudivě a spolu se snadno překlopí do neklidu.' },
+        mix: 'S rhodiolou a klanopraškou tvoří trojici ze sovětského výzkumu výkonnosti — každá zasahuje jinou část stresové reakce. Nekombinuj ho ale se silnými stimulanty ani s ženšenem, oboje působí povzbudivě a spolu se snadno překlopí do neklidu.' },
       en: {
         intro: 'The active compounds are eleutherosides, and their level in the root varies widely. That makes a standardised product matter more here than with other herbs.',
         list: [
@@ -1807,7 +1807,7 @@
           { n: 'Panax quinquefolius (americký)', f: 'Dlouhodobé napětí', d: 'Chladivý a mírnější. Snáší ho i ženy, kterým je asijský příliš.' },
           { n: 'Červený ženšen', f: 'Nejsilnější účinek', d: 'Napařovaný a sušený kořen. Působí výrazněji než bílý, i nežádoucí účinky jsou častější.' }
         ],
-        mix: 'Neberte ho spolu s eleutherem ani s rhodiolou — všechny tři povzbuzují a účinek se sčítá. Při warfarinu a při vysokém tlaku patří rozhodnutí lékaři, protože ženšen zasahuje do srážlivosti i do tlaku.' },
+        mix: 'Neber ho spolu s eleutherem ani s rhodiolou — všechny tři povzbuzují a účinek se sčítá. Při warfarinu a při vysokém tlaku patří rozhodnutí lékaři, protože ženšen zasahuje do srážlivosti i do tlaku.' },
       en: {
         intro: 'With ginseng the species and the processing matter as much as the dose. Tradition uses the Asian and American roots for opposite states.',
         list: [
@@ -1821,10 +1821,10 @@
         intro: 'Účinné silice se z tulsi uvolňují do horké vody lépe než ze suché kapsle, proto je čaj u téhle byliny plnohodnotná forma, ne kompromis.',
         list: [
           { n: 'Sypaný čaj z celého listu', f: 'Každodenní klid', d: 'Nejjemnější a nejlevnější. Dva šálky denně, ráno a večer.' },
-          { n: 'Extrakt v kapslích', f: 'Stálá dávka', d: 'Hodí se, když potřebujete měřitelné množství, třeba při úzkosti.' },
+          { n: 'Extrakt v kapslích', f: 'Stálá dávka', d: 'Hodí se, když potřebuješ měřitelné množství, třeba při úzkosti.' },
           { n: 'Tinktura', f: 'Akutní napětí', d: 'Kapky do vody, účinek během desítek minut.' }
         ],
-        mix: 'S ashwagandhou tvoří obvyklou dvojici pro dlouhodobé napětí — tulsi působí spíš přes den, ashwagandha večer. Protože mírně ředí krev, vysaďte ji dva týdny před plánovanou operací.' },
+        mix: 'S ashwagandhou tvoří obvyklou dvojici pro dlouhodobé napětí — tulsi působí spíš přes den, ashwagandha večer. Protože mírně ředí krev, vysaď ji dva týdny před plánovanou operací.' },
       en: {
         intro: 'Tulsi’s active oils release into hot water better than from a dry capsule, so tea is a full form here rather than a compromise.',
         list: [
@@ -1841,7 +1841,7 @@
           { n: 'Celý extrakt', f: 'Vyčerpání, krátkodobě', d: 'S glycyrrhizinem. Nejvýš 4–6 týdnů a jen při normálním tlaku.' },
           { n: 'Kořen jako odvar', f: 'Tradiční receptury', d: 'V čínské medicíně se přidává k ostatním bylinám, aby sladil jejich účinek.' }
         ],
-        mix: 'Glycyrrhizin snižuje draslík, proto k celému extraktu patří dost draslíku v jídle — banány, brambory, luštěniny. Nekombinujte ho s diuretiky ani s léky na tlak, kombinace draslík sráží dál.' },
+        mix: 'Glycyrrhizin snižuje draslík, proto k celému extraktu patří dost draslíku v jídle — banány, brambory, luštěniny. Nekombinuj ho s diuretiky ani s léky na tlak, kombinace draslík sráží dál.' },
       en: {
         intro: 'One compound decides how licorice behaves — glycyrrhizin. Depending on whether it was left in, you are dealing with two different herbs.',
         list: [
@@ -1858,7 +1858,7 @@
           { n: 'Extrakt na schisandriny', f: 'Pozornost a výdrž', d: 'Standardizovaný, obvykle 2 % a víc. Ráno s jídlem.' },
           { n: 'Prášek', f: 'Do nápojů', d: 'Levnější, ale obsah lignanů bývá neuvedený.' }
         ],
-        mix: 'Ovlivňuje jaterní enzymy, které odbourávají řadu léků — při užívání více léků najednou se proto o ní poraďte. Dobře jde dohromady s eleutherem a rhodiolou, s nimiž tvoří klasickou trojici pro výkon.' },
+        mix: 'Ovlivňuje jaterní enzymy, které odbourávají řadu léků — při užívání více léků najednou se proto o ní poraď. Dobře jde dohromady s eleutherem a rhodiolou, s nimiž tvoří klasickou trojici pro výkon.' },
       en: {
         intro: 'The berry is called the five-flavour fruit, each flavour tied in tradition to a different organ. In practice, lignan content decides.',
         list: [
@@ -1872,10 +1872,10 @@
         intro: 'Shilajit není bylina, ale pryskyřičná hmota ze skal. U žádného jiného doplňku nekolísá kvalita tolik, takže forma tu znamená hlavně důvěryhodnost výrobce.',
         list: [
           { n: 'Pryskyřice', f: 'Nejčistší forma', d: 'Hustá hmota, odebírá se kousek velikosti zrnka rýže a rozpouští v teplé vodě.' },
-          { n: 'Prášek', f: 'Snazší dávkování', d: 'Pohodlnější, ale častěji ředěný plnivy. Kontrolujte obsah fulvové kyseliny.' },
-          { n: 'Kapsle', f: 'Bez chuti', d: 'Nejdražší na gram účinné látky. Hodí se, pokud vám vadí zemitá chuť.' }
+          { n: 'Prášek', f: 'Snazší dávkování', d: 'Pohodlnější, ale častěji ředěný plnivy. Kontroluj obsah fulvové kyseliny.' },
+          { n: 'Kapsle', f: 'Bez chuti', d: 'Nejdražší na gram účinné látky. Hodí se, pokud ti vadí zemitá chuť.' }
         ],
-        mix: 'Rozpouštějte ho v teplé, ne vroucí vodě — var fulvovou kyselinu poškozuje. S CoQ10 se kombinuje kvůli mitochondriím, se železem naopak ne, protože shilajit sám železo obsahuje.' },
+        mix: 'Rozpouštěj ho v teplé, ne vroucí vodě — var fulvovou kyselinu poškozuje. S CoQ10 se kombinuje kvůli mitochondriím, se železem naopak ne, protože shilajit sám železo obsahuje.' },
       en: {
         intro: 'Shilajit is not a herb but a resin from rock. No other supplement varies so much in quality, so here the form is mostly about trusting the maker.',
         list: [
@@ -1889,10 +1889,10 @@
         intro: 'U téhle byliny je rozdíl mezi surovým a upraveným kořenem zásadní — jsou to v čínské medicíně dvě různá léčiva s jiným použitím i jinou bezpečností.',
         list: [
           { n: 'Upravený kořen (zhi he shou wu)', f: 'Vlasy, krev, dlouhověkost', d: 'Sušený a vařený v černé sójové omáčce. Jediná forma pro dlouhodobé užívání.' },
-          { n: 'Surový kořen (sheng)', f: 'Krátkodobě na zácpu', d: 'Silně projímá. Není to forma, kterou chcete brát denně.' },
+          { n: 'Surový kořen (sheng)', f: 'Krátkodobě na zácpu', d: 'Silně projímá. Není to forma, kterou chceš brát denně.' },
           { n: 'Alkoholový extrakt', f: 'Šetrnější k játrům', d: 'V literatuře se jaterní potíže popisují častěji u vodných výtažků.' }
         ],
-        mix: 'Berte ho v cyklech, ne trvale, a nechte si při delším užívání zkontrolovat jaterní testy. Nekombinujte ho s jinými bylinami zatěžujícími játra ani s paracetamolem ve vyšších dávkách.' },
+        mix: 'Ber ho v cyklech, ne trvale, a nech si při delším užívání zkontrolovat jaterní testy. Nekombinuj ho s jinými bylinami zatěžujícími játra ani s paracetamolem ve vyšších dávkách.' },
       en: {
         intro: 'With this root the difference between raw and prepared is fundamental — Chinese medicine treats them as two different medicines with different uses and different safety.',
         list: [
@@ -1907,9 +1907,9 @@
         list: [
           { n: 'Prášek ze stonku', f: 'Imunita a záněty', d: 'Nejběžnější forma. Hořká chuť, míchá se do teplé vody.' },
           { n: 'Odvar (kvátha)', f: 'Tradiční užití', d: 'Z čerstvého stonku, vaří se do třetiny objemu. Nejsilnější.' },
-          { n: 'Standardizovaný extrakt', f: 'Přesnější dávka', d: 'V kapslích, bez hořkosti. Hledejte Tinospora cordifolia.' }
+          { n: 'Standardizovaný extrakt', f: 'Přesnější dávka', d: 'V kapslích, bez hořkosti. Hledej Tinospora cordifolia.' }
         ],
-        mix: 'S ashwagandhou se kombinuje u vyčerpání, které provázejí opakované infekce — jedna tlumí stresovou reakci, druhá podporuje imunitu. Při autoimunitním onemocnění ji ale neberte bez lékaře, imunitu spíš rozbíhá.' },
+        mix: 'S ashwagandhou se kombinuje u vyčerpání, které provázejí opakované infekce — jedna tlumí stresovou reakci, druhá podporuje imunitu. Při autoimunitním onemocnění ji ale neber bez lékaře, imunitu spíš rozbíhá.' },
       en: {
         intro: 'Ayurveda uses the stem rather than the root, and the preparation changes what the herb is used for.',
         list: [
@@ -1923,7 +1923,7 @@
         intro: 'Kozinec se v Číně bere jako potravina i jako bylina, takže formy sahají od plátků do polévky po standardizovaný extrakt.',
         list: [
           { n: 'Plátky kořene', f: 'Každodenní vývar', d: 'Nejlevnější. Vaří se hodinu s masem nebo zeleninou a pak se vyndají.' },
-          { n: 'Extrakt na polysacharidy', f: 'Imunita', d: 'Standardizovaný, měřitelná dávka. Hledejte obsah polysacharidů v procentech.' },
+          { n: 'Extrakt na polysacharidy', f: 'Imunita', d: 'Standardizovaný, měřitelná dávka. Hledej obsah polysacharidů v procentech.' },
           { n: 'Tekutý extrakt', f: 'Bez vaření', d: 'Kapky do vody. Rychlejší, ale dražší než plátky.' }
         ],
         mix: 'Bere se dlouhodobě a preventivně, ne až při nachlazení. Při hormonálně citlivém nádoru a během chemoterapie o něm rozhoduje lékař, protože má estrogenní aktivitu a může do léčby zasáhnout.' },
@@ -1943,7 +1943,7 @@
           { n: 'Celý mletý bob', f: 'Tradiční užití', d: 'Slabší a proměnlivý obsah. Ve Střední Americe se praží jako náhražka kávy.' },
           { n: 'Vyšší standardizace (40–98 %)', f: 'Klinické dávky', d: 'Patří do rukou lékaře, ne do samoléčby.' }
         ],
-        mix: 'Bílkovina v jídle soutěží s L-dopou o stejný přenašeč, proto se bere nalačno. Nikdy ji nekombinujte s antidepresivy typu SSRI nebo IMAO ani s léky na Parkinsonovu chorobu — dopaminové účinky se sčítají.' },
+        mix: 'Bílkovina v jídle soutěží s L-dopou o stejný přenašeč, proto se bere nalačno. Nikdy ji nekombinuj s antidepresivy typu SSRI nebo IMAO ani s léky na Parkinsonovu chorobu — dopaminové účinky se sčítají.' },
       en: {
         intro: 'Mucuna differs from the other adaptogens in containing a compound with a direct drug effect — L-dopa. So the form and content matter more than with a herb.',
         list: [
@@ -1960,7 +1960,7 @@
           { n: 'Extrakt na gypenosidy', f: 'Metabolismus a výkon', d: 'Měřitelná dávka. Před tréninkem kvůli průtoku krve.' },
           { n: 'Prášek', f: 'Do nápojů', d: 'Levnější, ale obsah gypenosidů bývá neuvedený.' }
         ],
-        mix: 'S kozincem se v Číně kombinuje běžně. Protože zvyšuje průtok krve, poraďte se při lécích na ředění krve, a při potlačené imunitě po transplantaci ho neberte vůbec.' },
+        mix: 'S kozincem se v Číně kombinuje běžně. Protože zvyšuje průtok krve, poraď se při lécích na ředění krve, a při potlačené imunitě po transplantaci ho neber vůbec.' },
       en: {
         intro: 'In southern China it is drunk as an ordinary tea, so here too the most traditional form is also the gentlest.',
         list: [
@@ -1979,9 +1979,9 @@
           { n: 'Threonát', f: 'Mozek, paměť, spánek', d: 'Jediná forma se studiemi na průnik do mozku. Výrazně dražší, dat je zatím málo.' },
           { n: 'Taurát', f: 'Srdce a krevní tlak', d: 'Hořčík navázaný na taurin. Používá se u palpitací a vysokého tlaku.' },
           { n: 'Oxid', f: 'Nejlevnější varianta', d: 'Vstřebá se jen pár procent. Funguje hlavně jako projímadlo — na doplnění zásob je slabý.' },
-          { n: 'Sulfát (Epsomská sůl)', f: 'Koupele', d: 'Příjemné na ztuhlé svaly, ale vstřebávání kůží není prokázané. Berte to jako relaxaci, ne jako dávku.' }
+          { n: 'Sulfát (Epsomská sůl)', f: 'Koupele', d: 'Příjemné na ztuhlé svaly, ale vstřebávání kůží není prokázané. Ber to jako relaxaci, ne jako dávku.' }
         ],
-        mix: 'Nejdřív jedno upřesnění, protože se to často plete: samotný hořčík je ve všech formách stejný ion. Co se liší, je nosič, na který je navázaný — glycin uklidňuje, taurin působí na srdce, threonát projde do mozku, citrát táhne vodu do střeva. Ve střevě se ale formy sečtou do jedné celkové dávky — tři najednou tedy nepřinesou tři různé účinky, jen vyšší dávku hořčíku, kterou střevo odbaví průjmem. Vyberte formu podle toho, co řešíte, a počítejte vždy elementární hořčík, ne hmotnost tablety. Evropský strop pro hořčík z doplňků je 350 mg denně — hořčík z jídla se do něj nepočítá. Dávky nad 200 mg rozdělte do dvou porcí. A hořčík, vápník, zinek a železo soutěží o stejné přenašeče ve střevě, takže je neberte v jednu chvíli — rozestup aspoň dvě hodiny.'
+        mix: 'Nejdřív jedno upřesnění, protože se to často plete: samotný hořčík je ve všech formách stejný ion. Co se liší, je nosič, na který je navázaný — glycin uklidňuje, taurin působí na srdce, threonát projde do mozku, citrát táhne vodu do střeva. Ve střevě se ale formy sečtou do jedné celkové dávky — tři najednou tedy nepřinesou tři různé účinky, jen vyšší dávku hořčíku, kterou střevo odbaví průjmem. Vyber formu podle toho, co řešíš, a počítej vždy elementární hořčík, ne hmotnost tablety. Evropský strop pro hořčík z doplňků je 350 mg denně — hořčík z jídla se do něj nepočítá. Dávky nad 200 mg rozděl do dvou porcí. A hořčík, vápník, zinek a železo soutěží o stejné přenašeče ve střevě, takže je neber v jednu chvíli — rozestup aspoň dvě hodiny.'
       },
       en: {
         intro: 'The label always names a magnesium salt — what matters is how much elemental magnesium it carries and how well it absorbs. The same "400 mg" can behave very differently.',
@@ -2001,11 +2001,11 @@
       cs: { intro: 'U hub rozhoduje víc než dávka to, co je vlastně v sáčku. Účinné látky jsou uzavřené v chitinové buněčné stěně, kterou lidské trávení nerozloží — bez extrakce projde houba tělem téměř beze změny.',
         list: [
           { n: 'Dvojitá extrakce', f: 'Zlatý standard', d: 'Horká voda vytáhne beta-glukany, alkohol triterpeny. Reishi potřebuje obojí — uklidňující účinek nesou právě triterpeny.' },
-          { n: 'Beta-glukany, ne „polysacharidy"', f: 'Čtěte etiketu', d: 'Hledejte obsah beta-glukanů (ideálně nad 25 %). Údaj „polysacharidy 40 %" často znamená hlavně škrob z pěstebního substrátu.' },
+          { n: 'Beta-glukany, ne „polysacharidy"', f: 'Čti etiketu', d: 'Hledej obsah beta-glukanů (ideálně nad 25 %). Údaj „polysacharidy 40 %" často znamená hlavně škrob z pěstebního substrátu.' },
           { n: 'Plodnice vs. mycelium', f: 'Plodnice je lepší', d: 'Mycelium pěstované na rýži nebo ovsu obsahuje jen zlomek účinných látek a hodně obilného škrobu.' },
           { n: 'Poměr extrakce', f: '8:1 a výš', d: 'Osm kilo houby na jedno kilo extraktu. Nižší poměr znamená slabší přípravek.' }
         ],
-        mix: 'Reishi mírně ředí krev — nekombinujte s warfarinem ani vysokými dávkami omega-3 bez lékaře. Houby se nemíchají s imunosupresivy, protože imunitu naopak aktivují. Večer se snáší nejlépe; cordyceps naopak ráno, jinak ruší spánek. Vitamin C zvyšuje vstřebání beta-glukanů, proto se houby často pijí s citronem.'
+        mix: 'Reishi mírně ředí krev — nekombinuj s warfarinem ani vysokými dávkami omega-3 bez lékaře. Houby se nemíchají s imunosupresivy, protože imunitu naopak aktivují. Večer se snáší nejlépe; cordyceps naopak ráno, jinak ruší spánek. Vitamin C zvyšuje vstřebání beta-glukanů, proto se houby často pijí s citronem.'
       },
       en: { intro: 'With mushrooms, what is in the bag matters more than the dose. The active compounds sit inside a chitin cell wall that human digestion cannot break — without extraction the mushroom passes through almost unchanged.',
         list: [
@@ -2039,7 +2039,7 @@
           { n: 'Citrát', f: 'Nalačno i s jídlem', d: 'Vstřebá se i při nízké žaludeční kyselosti — vhodný po padesátce a při lécích na pálení žáhy.' },
           { n: 'Uhličitan', f: 'S jídlem', d: 'Levnější a koncentrovanější, ale potřebuje žaludeční kyselinu.' }
         ],
-        mix: 'Střevo zvládne najednou vstřebat jen asi 500 mg, takže vyšší denní dávku rozdělte do dvou porcí. Vápník soutěží o stejné přenašeče se železem, zinkem i hořčíkem — mezi nimi nechte aspoň dvě hodiny. Naopak s vitaminem D a K2 patří dohromady: D vstřebávání řídí a K2 pomáhá vápník uložit do kosti místo do cévní stěny.' },
+        mix: 'Střevo zvládne najednou vstřebat jen asi 500 mg, takže vyšší denní dávku rozděl do dvou porcí. Vápník soutěží o stejné přenašeče se železem, zinkem i hořčíkem — mezi nimi nech aspoň dvě hodiny. Naopak s vitaminem D a K2 patří dohromady: D vstřebávání řídí a K2 pomáhá vápník uložit do kosti místo do cévní stěny.' },
       en: { intro: 'The two main forms differ in when to take them.',
         list: [
           { n: 'Citrate', f: 'With or without food', d: 'Absorbs even with low stomach acid — suits women over 50 and anyone on acid reducers.' },
@@ -2076,7 +2076,7 @@
           { n: 'Etylestery', f: 'Levnější', d: 'Nejčastější v levných doplňcích. Bez tučného jídla se vstřebá málo a rychleji žlukne.' },
           { n: 'Řasová DHA', f: 'Bez ryb', d: 'Rostlinný zdroj hotové DHA — vhodný pro veganky i v těhotenství, bez rizika těžkých kovů.' }
         ],
-        mix: 'Západní strava má poměr omega-6 : omega-3 kolem 15:1, přitom evolučně je to 4:1 — proto dává větší smysl ubrat slunečnicový olej než přidat další kapsli. Vždy s tukem. Na obalu čtěte gramy EPA a DHA, ne celkovou hmotnost oleje. Vysoké dávky nad 3 g denně nekombinujte s warfarinem ani před operací. Olej skladujte v chladu a poznáte-li rybí říhání nebo zatuchlý pach, je zoxidovaný a spíš škodí. Stav se měří omega-3 indexem, cílem je 8–12 %.' },
+        mix: 'Západní strava má poměr omega-6 : omega-3 kolem 15:1, přitom evolučně je to 4:1 — proto dává větší smysl ubrat slunečnicový olej než přidat další kapsli. Vždy s tukem. Na obalu čti gramy EPA a DHA, ne celkovou hmotnost oleje. Vysoké dávky nad 3 g denně nekombinuj s warfarinem ani před operací. Olej skladuj v chladu a poznáš-li rybí říhání nebo zatuchlý pach, je zoxidovaný a spíš škodí. Stav se měří omega-3 indexem, cílem je 8–12 %.' },
       en: { intro: 'Omega-3, 6 and 9 are not three versions of one thing. Omega-3 and 6 are essential and compete for the same enzymes. Omega-9 the body makes itself. That is why a "3-6-9 complex" makes little sense: it adds what we already have too much of and dilutes what we lack.',
         list: [
           { n: 'EPA (omega-3)', f: 'Mood and inflammation', d: 'Mood studies use 1,000 mg or more daily, weighted towards EPA. It dampens inflammatory signalling.' },
@@ -2112,7 +2112,7 @@
           { n: 'Oxid', f: 'Levná varianta', d: 'Vstřebává se výrazně hůř.' },
           { n: 'Pastilky (acetát)', f: 'Nachlazení', d: 'Fungují jen při rozpouštění v ústech a podané v prvních hodinách.' }
         ],
-        mix: 'Zinek a měď soutěží ve střevě o stejný přenašeč, takže dlouhodobě nad 25 mg denně měď vytlačí — buď dávku snižte, nebo doplňte 1–2 mg mědi. Se železem a vápníkem se o přenašeče přetahuje stejně, proto mezi nimi nechte dvě hodiny. S vitaminem C naopak dobře funguje. Nalačno často zvedá žaludek, večer s jídlem bývá nejlépe snášený.' },
+        mix: 'Zinek a měď soutěží ve střevě o stejný přenašeč, takže dlouhodobě nad 25 mg denně měď vytlačí — buď dávku sniž, nebo doplň 1–2 mg mědi. Se železem a vápníkem se o přenašeče přetahuje stejně, proto mezi nimi nech dvě hodiny. S vitaminem C naopak dobře funguje. Nalačno často zvedá žaludek, večer s jídlem bývá nejlépe snášený.' },
       en: { intro: 'Forms differ in absorption and how they sit on an empty stomach.',
         list: [
           { n: 'Picolinate / bisglycinate', f: 'Everyday use', d: 'Absorb well, tolerable without food.' },
@@ -2142,7 +2142,7 @@
           { n: 'D-chiro-inositol', f: 'Inzulin', d: 'Menší podíl, v těle je přirozeně vzácnější.' },
           { n: 'Poměr 40:1', f: 'Nejčastější volba', d: 'Odpovídá přirozenému poměru v těle; guideline ale konkrétní poměr nedoporučuje.' }
         ],
-        mix: 'Denní dávka se dělí na ráno a večer, protože se z těla vyplavuje během několika hodin. S NAC a vitaminem D tvoří u PCOS obvyklou trojici — každý zasahuje inzulinovou signalizaci jinde. Kyselina listová se do přípravků přidává běžně a nevadí. Pozor jen na kombinaci s metforminem nebo jinými léky na cukr: účinek se sčítá a glykémie může klesnout níž, než čekáte.' },
+        mix: 'Denní dávka se dělí na ráno a večer, protože se z těla vyplavuje během několika hodin. S NAC a vitaminem D tvoří u PCOS obvyklou trojici — každý zasahuje inzulinovou signalizaci jinde. Kyselina listová se do přípravků přidává běžně a nevadí. Pozor jen na kombinaci s metforminem nebo jinými léky na cukr: účinek se sčítá a glykémie může klesnout níž, než čekáš.' },
       en: { intro: 'In PCOS the debate is mostly about the ratio of two forms.',
         list: [
           { n: 'Myo-inositol', f: 'Ovulation', d: 'The dominant form in the ovary.' },
@@ -2154,10 +2154,10 @@
     creatine: {
       cs: { intro: 'Tady je volba jednoduchá — jedna forma má data, ostatní marketing.',
         list: [
-          { n: 'Monohydrát', f: 'Všechno', d: 'Stovky studií, nejlevnější. Hledejte označení Creapure nebo jiný test čistoty.' },
+          { n: 'Monohydrát', f: 'Všechno', d: 'Stovky studií, nejlevnější. Hledej označení Creapure nebo jiný test čistoty.' },
           { n: 'HCl, kre-alkalyn a další', f: 'Nic navíc', d: 'Dražší, bez důkazu, že fungují lépe.' }
         ],
-        mix: 'Sval se sytí postupně, takže rozhoduje každodennost, ne hodina — nasycovací fáze není nutná, jen urychlí první týden. Se sacharidy nebo bílkovinou se vstřebá o něco lépe, protože inzulin ho vtahuje do svalu. Kofein ve stejné dávce si s ním podle některých studií překáží, proto radši s odstupem. A pijte víc vody: kreatin ji do svalu váže.' },
+        mix: 'Sval se sytí postupně, takže rozhoduje každodennost, ne hodina — nasycovací fáze není nutná, jen urychlí první týden. Se sacharidy nebo bílkovinou se vstřebá o něco lépe, protože inzulin ho vtahuje do svalu. Kofein ve stejné dávce si s ním podle některých studií překáží, proto radši s odstupem. A pij víc vody: kreatin ji do svalu váže.' },
       en: { intro: 'An easy choice — one form has the data, the rest have marketing.',
         list: [
           { n: 'Monohydrate', f: 'Everything', d: 'Hundreds of studies, cheapest. Look for Creapure or another purity mark.' },
@@ -2171,12 +2171,12 @@
           { n: 'Říjen až březen', f: 'Hlavní období', d: 'Kůže si nevyrobí nic, veškerý vitamin D pochází z jídla a doplňků. Obvyklá dávka pro dospělou ženu je 800 až 2 000 IU denně.' },
           { n: 'Duben až září', f: 'Často stačí slunce', d: 'Patnáct až dvacet minut na poledním slunci s odhalenými pažemi a nohama vyrobí řádově tisíce IU. Doplňovat je potřeba jen při práci uvnitř nebo důsledném používání opalovacích krémů.' },
           { n: 'Tmavší typ pleti', f: 'Delší čas na slunci', d: 'Melanin funguje jako přirozený filtr, takže stejné množství vitaminu D vzniká i třikrát až šestkrát pomaleji.' },
-          { n: 'Po padesátce', f: 'Nižší tvorba', d: 'Schopnost kůže vyrábět vitamin D s věkem klesá zhruba na polovinu. Potřeba doplňování proto roste, i když trávíte venku stejně času.' },
+          { n: 'Po padesátce', f: 'Nižší tvorba', d: 'Schopnost kůže vyrábět vitamin D s věkem klesá zhruba na polovinu. Potřeba doplňování proto roste, i když trávíš venku stejně času.' },
           { n: 'D3 (cholekalciferol)', f: 'Standard', d: 'Zvyšuje hladinu v krvi spolehlivěji než D2 a drží ji déle.' },
           { n: 'D2 (ergokalciferol)', f: 'Rostlinná varianta', d: 'Z hub, slabší a kratší účinek na hladinu 25-OH-D.' },
           { n: 'D3 v oleji', f: 'Lepší vstřebání', d: 'Kapky v oleji nebo měkké kapsle se vstřebají líp než suché tablety, protože jde o vitamin rozpustný v tucích.' }
         ],
-        mix: 'Berte ho s jídlem, ve kterém je tuk — bez něj se vstřebá jen zlomek. Doplňte K2, aby vápník mířil do kostí a ne do cév, a hořčík, bez kterého se vitamin D v játrech vůbec neaktivuje. Evropský strop je 4 000 IU denně a vyšší dávky patří až po změření hladiny 25-OH-D. Pokud si necháte hladinu změřit, udělejte to na konci zimy, kdy bývá nejnižší — hodnota z léta vám o vašem riziku nic neřekne.'
+        mix: 'Ber ho s jídlem, ve kterém je tuk — bez něj se vstřebá jen zlomek. Doplň K2, aby vápník mířil do kostí a ne do cév, a hořčík, bez kterého se vitamin D v játrech vůbec neaktivuje. Evropský strop je 4 000 IU denně a vyšší dávky patří až po změření hladiny 25-OH-D. Pokud si necháš hladinu změřit, udělej to na konci zimy, kdy bývá nejnižší — hodnota z léta ti o vašem riziku nic neřekne.'
       },
       en: { intro: 'With vitamin D the season decides everything. Above the 50th parallel — and all of Czechia lies higher — the sun sits so low from October to March that almost no UVB reaches the ground and skin makes essentially none. Supplementing therefore matters mainly in that window, while in summer a quarter of an hour outdoors with bare arms is enough. Newer work also agrees that the often-quoted 400 IU is closer to a rickets-prevention minimum than a dose that maintains a decent level.',
         list: [
@@ -2198,7 +2198,7 @@
           { n: 'D2 (ergokalciferol)', f: 'Rostlinná varianta', d: 'Z hub, slabší efekt na hladinu 25-OH-D.' },
           { n: 'D3 v oleji', f: 'Lepší vstřebání', d: 'Kapky v oleji nebo měkké kapsle se vstřebají líp než suché tablety.' }
         ],
-        mix: 'Berte s jídlem obsahujícím tuk. Doplňte K2, aby vápník mířil do kostí, a hořčík, bez kterého se vitamin D neaktivuje. Evropský strop je 4 000 IU denně.' },
+        mix: 'Ber s jídlem obsahujícím tuk. Doplň K2, aby vápník mířil do kostí, a hořčík, bez kterého se vitamin D neaktivuje. Evropský strop je 4 000 IU denně.' },
       en: { intro: 'D2 and D3 are not the same, and D alone is not enough.',
         list: [
           { n: 'D3 (cholecalciferol)', f: 'The standard', d: 'Raises blood levels more reliably than D2.' },
@@ -2220,65 +2220,65 @@
 
   /* what to check on the label before you buy */
   const BUY = {
-    amalaki: { cs: ['Na obalu má být celý plod nebo extrakt z plodu, ne „aroma".', 'Barva má být šedozelená až hnědá — jasně zelený prášek bývá dobarvený.', 'Hledejte rozbor na těžké kovy, ájurvédské byliny se jimi občas kontaminují.'],
+    amalaki: { cs: ['Na obalu má být celý plod nebo extrakt z plodu, ne „aroma".', 'Barva má být šedozelená až hnědá — jasně zelený prášek bývá dobarvený.', 'Hledej rozbor na těžké kovy, ájurvédské byliny se jimi občas kontaminují.'],
       en: ['The label should say whole fruit or fruit extract, not "flavouring".', 'Colour should be grey-green to brown — a bright green powder is usually dyed.', 'Look for a heavy-metal report; Ayurvedic herbs are sometimes contaminated.'] },
-    eleuthero: { cs: ['Musí tam stát Eleutherococcus senticosus, ne Panax — jsou to jiné rostliny.', 'Standardizace na eleutherosidy, 0,8 % a víc.', 'Vybírejte výrobce, který uvádí původ kořene a test na příměsi.'],
+    eleuthero: { cs: ['Musí tam stát Eleutherococcus senticosus, ne Panax — jsou to jiné rostliny.', 'Standardizace na eleutherosidy, 0,8 % a víc.', 'Vybírej výrobce, který uvádí původ kořene a test na příměsi.'],
       en: ['It must say Eleutherococcus senticosus, not Panax — different plants.', 'Standardised to eleutherosides, 0.8% or more.', 'Choose a maker that states the origin of the root and tests for adulterants.'] },
-    ginseng: { cs: ['Obsah ginsenosidů v procentech patří na obal — bez něj nevíte, co kupujete.', 'Druh musí být uvedený: Panax ginseng hřeje, Panax quinquefolius chladí.', 'U nejlevnějších přípravků bývají příměsi a mladé kořeny s nízkým obsahem.'],
+    ginseng: { cs: ['Obsah ginsenosidů v procentech patří na obal — bez něj nevíš, co kupuješ.', 'Druh musí být uvedený: Panax ginseng hřeje, Panax quinquefolius chladí.', 'U nejlevnějších přípravků bývají příměsi a mladé kořeny s nízkým obsahem.'],
       en: ['The ginsenoside percentage belongs on the label — without it you cannot tell what you bought.', 'The species must be named: Panax ginseng warms, Panax quinquefolius cools.', 'The cheapest products often contain adulterants and young, weak roots.'] },
-    tulsi: { cs: ['U čaje hledejte celý list, ne drť v sáčku — silice se z drti rychle ztrácejí.', 'Ocimum sanctum nebo tenuiflorum, ne běžná bazalka.', 'Bio certifikace se vyplatí, tulsi se pěstuje i v oblastech se zátěží.'],
+    tulsi: { cs: ['U čaje hledej celý list, ne drť v sáčku — silice se z drti rychle ztrácejí.', 'Ocimum sanctum nebo tenuiflorum, ne běžná bazalka.', 'Bio certifikace se vyplatí, tulsi se pěstuje i v oblastech se zátěží.'],
       en: ['For tea look for whole leaf, not dust in a bag — the oils fade fast from dust.', 'Ocimum sanctum or tenuiflorum, not ordinary basil.', 'Organic certification is worth it; tulsi is also grown in polluted areas.'] },
-    licorice: { cs: ['Při vysokém tlaku výhradně DGL — poznáte ho podle zkratky přímo v názvu.', 'Obsah glycyrrhizinu má být na obalu v procentech.', 'Bonbony a lékořicové cukrovinky nejsou doplněk, ale cukr s malým množstvím extraktu.'],
+    licorice: { cs: ['Při vysokém tlaku výhradně DGL — poznáš ho podle zkratky přímo v názvu.', 'Obsah glycyrrhizinu má být na obalu v procentech.', 'Bonbony a lékořicové cukrovinky nejsou doplněk, ale cukr s malým množstvím extraktu.'],
       en: ['With high blood pressure, only DGL — it is named in the product title.', 'The glycyrrhizin percentage belongs on the label.', 'Licorice sweets are not a supplement, just sugar with a trace of extract.'] },
     schisandra: { cs: ['Schisandra chinensis, ne sphenanthera — druhá je v Číně brána jako jiná bylina.', 'Standardizace na schisandriny, obvykle 2 % a víc.', 'Celé sušené plody mají být lesklé a tmavě červené, ne šedé.'],
       en: ['Schisandra chinensis, not sphenanthera — China treats the second as a different herb.', 'Standardised to schisandrins, usually 2% or more.', 'Whole dried berries should be glossy and deep red, not grey.'] },
-    shilajit: { cs: ['Bez laboratorního rozboru na těžké kovy ho nekupujte — to je u shilajitu zásadní.', 'Obsah fulvové kyseliny v procentech, ideálně nad 50 %.', 'Pravá pryskyřice je v teple měkká a ve studenu tvrdne. Prášek bývá naředěný.'],
+    shilajit: { cs: ['Bez laboratorního rozboru na těžké kovy ho nekupuj — to je u shilajitu zásadní.', 'Obsah fulvové kyseliny v procentech, ideálně nad 50 %.', 'Pravá pryskyřice je v teple měkká a ve studenu tvrdne. Prášek bývá naředěný.'],
       en: ['Do not buy it without a heavy-metal lab report — with shilajit this is essential.', 'Fulvic acid percentage, ideally above 50%.', 'Real resin softens in warmth and hardens when cold. Powders are often diluted.'] },
-    'he-shou-wu': { cs: ['Na obalu musí být „upravený" nebo „vařený" kořen (zhi he shou wu).', 'Surový kořen (sheng) je jiná bylina s projímavým účinkem.', 'Kupujte jen tam, kde uvádějí původ — jaterní potíže se pojily s neznačenými produkty.'],
+    'he-shou-wu': { cs: ['Na obalu musí být „upravený" nebo „vařený" kořen (zhi he shou wu).', 'Surový kořen (sheng) je jiná bylina s projímavým účinkem.', 'Kupuj jen tam, kde uvádějí původ — jaterní potíže se pojily s neznačenými produkty.'],
       en: ['The label must say prepared or cooked root (zhi he shou wu).', 'Raw root (sheng) is a different herb with a laxative action.', 'Buy only where the origin is stated — liver problems have been linked to unlabelled products.'] },
-    guduchi: { cs: ['Tinospora cordifolia, ne Tinospora crispa — ta je spojovaná s jaterními potížemi.', 'Stonek, ne list, pokud chcete tradiční formu.', 'Rozbor na těžké kovy stejně jako u ostatních ájurvédských bylin.'],
+    guduchi: { cs: ['Tinospora cordifolia, ne Tinospora crispa — ta je spojovaná s jaterními potížemi.', 'Stonek, ne list, pokud chceš tradiční formu.', 'Rozbor na těžké kovy stejně jako u ostatních ájurvédských bylin.'],
       en: ['Tinospora cordifolia, not Tinospora crispa — the latter is linked to liver problems.', 'Stem rather than leaf if you want the traditional form.', 'A heavy-metal report, as with other Ayurvedic herbs.'] },
-    astragalus: { cs: ['Astragalus membranaceus — jiné druhy kozince se v medicíně nepoužívají.', 'U extraktu hledejte obsah polysacharidů, ne jen poměr „10:1".', 'Sušené plátky kořene jsou nejlevnější a hodí se do vývaru.'],
+    astragalus: { cs: ['Astragalus membranaceus — jiné druhy kozince se v medicíně nepoužívají.', 'U extraktu hledej obsah polysacharidů, ne jen poměr „10:1".', 'Sušené plátky kořene jsou nejlevnější a hodí se do vývaru.'],
       en: ['Astragalus membranaceus — other Astragalus species are not medicinal.', 'For an extract, look for polysaccharide content, not just a "10:1" ratio.', 'Dried root slices are cheapest and work in broth.'] },
-    mucuna: { cs: ['Obsah L-dopy v procentech patří na obal, jinak dávku neodhadnete.', 'Vyhněte se přípravkům, které L-dopu neuvádějí vůbec.', 'Neberte spolu s antidepresivy ani s léky na Parkinsonovu chorobu.'],
+    mucuna: { cs: ['Obsah L-dopy v procentech patří na obal, jinak dávku neodhadneš.', 'Vyhni se přípravkům, které L-dopu neuvádějí vůbec.', 'Neber spolu s antidepresivy ani s léky na Parkinsonovu chorobu.'],
       en: ['The L-dopa percentage belongs on the label or you cannot judge the dose.', 'Avoid products that do not state L-dopa at all.', 'Do not take alongside antidepressants or Parkinson’s medication.'] },
-    jiaogulan: { cs: ['Gynostemma pentaphyllum — pětilistá, odtud jméno.', 'U čaje hledejte celý list, u extraktu obsah gypenosidů.', 'Při lécích na ředění krve se před koupí poraďte.'],
+    jiaogulan: { cs: ['Gynostemma pentaphyllum — pětilistá, odtud jméno.', 'U čaje hledej celý list, u extraktu obsah gypenosidů.', 'Při lécích na ředění krve se před koupí poraď.'],
       en: ['Gynostemma pentaphyllum — five-leaved, hence the name.', 'For tea look for whole leaf; for extract, gypenoside content.', 'Check with a doctor first if you take blood thinners.'] },
-    magnesium: { cs: ['Hledejte údaj „elementární hořčík" — 500 mg citrátu znamená jen asi 80 mg hořčíku.', 'Glycinát a bisglycinát jsou totéž. Pokud je v složení „oxid" na prvním místě, jde o nejlevnější variantu.', 'Vyhněte se směsím se třemi formami naráz — platíte za marketing a hořčík se stejně sečte.'],
+    magnesium: { cs: ['Hledej údaj „elementární hořčík" — 500 mg citrátu znamená jen asi 80 mg hořčíku.', 'Glycinát a bisglycinát jsou totéž. Pokud je v složení „oxid" na prvním místě, jde o nejlevnější variantu.', 'Vyhni se směsím se třemi formami naráz — platíš za marketing a hořčík se stejně sečte.'],
       en: ['Look for "elemental magnesium" — 500 mg of citrate is only about 80 mg of magnesium.', 'Glycinate and bisglycinate are the same thing. If oxide leads the ingredients, it is the cheapest version.', 'Skip blends of three forms at once — you pay for marketing and the magnesium adds up anyway.'] },
-    'vitamin-d3': { cs: ['D3, ne D2. V kapkách nebo měkkých kapslích s olejem, ne v suché tabletě.', 'Ideálně v kombinaci s K2 (MK-7). Pokud není, kupte K2 zvlášť.', 'Evropský strop je 4 000 IU denně — vyšší dávky patří k lékaři po odběru.'],
+    'vitamin-d3': { cs: ['D3, ne D2. V kapkách nebo měkkých kapslích s olejem, ne v suché tabletě.', 'Ideálně v kombinaci s K2 (MK-7). Pokud není, kup K2 zvlášť.', 'Evropský strop je 4 000 IU denně — vyšší dávky patří k lékaři po odběru.'],
       en: ['D3, not D2. In oil drops or softgels rather than a dry tablet.', 'Ideally combined with K2 (MK-7). If not, buy K2 separately.', 'The EU ceiling is 4,000 IU a day — higher belongs with a doctor after testing.'] },
-    iron: { cs: ['Bisglycinát, pokud vám železo dělá zácpu. Síran je levnější, ale drsnější.', 'Na obalu musí být elementární železo, ne hmotnost soli.', 'Kombinace s vitaminem C v jedné tabletě je výhoda, ne marketing.'],
+    iron: { cs: ['Bisglycinát, pokud ti železo dělá zácpu. Síran je levnější, ale drsnější.', 'Na obalu musí být elementární železo, ne hmotnost soli.', 'Kombinace s vitaminem C v jedné tabletě je výhoda, ne marketing.'],
       en: ['Bisglycinate if iron constipates you. Sulfate is cheaper but harsher.', 'The label must state elemental iron, not the weight of the salt.', 'A built-in vitamin C combination is genuinely useful, not just marketing.'] },
-    'omega-3': { cs: ['Sečtěte EPA + DHA na kapsli — ne „1 000 mg rybího oleje".', 'Hledejte „rTG" nebo triglyceridovou formu a certifikát čistoty (IFOS, Friend of the Sea).', 'Kapsle by neměly páchnout. Zatuchlý pach znamená zoxidovaný olej.'],
+    'omega-3': { cs: ['Sečti EPA + DHA na kapsli — ne „1 000 mg rybího oleje".', 'Hledej „rTG" nebo triglyceridovou formu a certifikát čistoty (IFOS, Friend of the Sea).', 'Kapsle by neměly páchnout. Zatuchlý pach znamená zoxidovaný olej.'],
       en: ['Add up EPA + DHA per capsule — not "1,000 mg of fish oil".', 'Look for "rTG" or triglyceride form and a purity certificate (IFOS, Friend of the Sea).', 'Capsules should not smell. A stale odour means the oil has oxidised.'] },
-    b12: { cs: ['Metylkobalamin nebo směs s adenosylkobalaminem. Sublingvální při potížích se vstřebáváním.', 'Vysoké číslo (500–1 000 µg) není předávkování — vstřebá se jen zlomek.', 'U veganek hledejte doplněk, ne obohacené řasy.'],
+    b12: { cs: ['Metylkobalamin nebo směs s adenosylkobalaminem. Sublingvální při potížích se vstřebáváním.', 'Vysoké číslo (500–1 000 µg) není předávkování — vstřebá se jen zlomek.', 'U veganek hledej doplněk, ne obohacené řasy.'],
       en: ['Methylcobalamin, or a blend with adenosylcobalamin. Sublingual if absorption is an issue.', 'A big number (500–1,000 mcg) is not an overdose — only a fraction absorbs.', 'If vegan, choose a supplement rather than fortified algae.'] },
-    zinc: { cs: ['Pikolinát nebo bisglycinát. Oxid zinečnatý se vstřebává nejhůř.', 'Nad 25 mg denně dlouhodobě jen s mědí v poměru zhruba 15:1.', 'Na nachlazení kupujte pastilky, ne tablety — musí se rozpustit v ústech.'],
+    zinc: { cs: ['Pikolinát nebo bisglycinát. Oxid zinečnatý se vstřebává nejhůř.', 'Nad 25 mg denně dlouhodobě jen s mědí v poměru zhruba 15:1.', 'Na nachlazení kupuj pastilky, ne tablety — musí se rozpustit v ústech.'],
       en: ['Picolinate or bisglycinate. Zinc oxide absorbs worst.', 'Above 25 mg daily long term, only with copper at roughly a 15:1 ratio.', 'For colds buy lozenges, not tablets — they must dissolve in the mouth.'] },
-    calcium: { cs: ['Citrát, pokud berete léky na pálení žáhy nebo je vám přes padesát.', 'Nekupujte tablety nad 500 mg — víc se najednou nevstřebá.', 'Spočítejte si nejdřív příjem z jídla a doplňujte jen rozdíl.'],
+    calcium: { cs: ['Citrát, pokud bereš léky na pálení žáhy nebo je ti přes padesát.', 'Nekupuj tablety nad 500 mg — víc se najednou nevstřebá.', 'Spočítej si nejdřív příjem z jídla a doplňuj jen rozdíl.'],
       en: ['Citrate if you take acid reducers or are over 50.', 'Do not buy tablets above 500 mg — more does not absorb at once.', 'Work out your food intake first and supplement only the gap.'] },
-    folate: { cs: ['Před otěhotněním a v prvním trimestru kupujte kyselinu listovou — má přímý důkaz na prevenci rozštěpu.', 'Metylfolát je v pořádku jako doplněk navíc, ne jako náhrada.', 'Prenatální doplněk by měl obsahovat aspoň 400 µg.'],
+    folate: { cs: ['Před otěhotněním a v prvním trimestru kupuj kyselinu listovou — má přímý důkaz na prevenci rozštěpu.', 'Metylfolát je v pořádku jako doplněk navíc, ne jako náhrada.', 'Prenatální doplněk by měl obsahovat aspoň 400 µg.'],
       en: ['Before conception and in the first trimester buy folic acid — it has the direct prevention evidence.', 'Methylfolate is fine as an addition, not a replacement.', 'A prenatal should contain at least 400 mcg.'] },
-    creatine: { cs: ['Jen monohydrát. Všechno ostatní je dražší bez důkazu.', 'Hledejte značku Creapure nebo jiný doklad o čistotě.', 'Prášek je levnější než kapsle a chutnově neutrální.'],
+    creatine: { cs: ['Jen monohydrát. Všechno ostatní je dražší bez důkazu.', 'Hledej značku Creapure nebo jiný doklad o čistotě.', 'Prášek je levnější než kapsle a chutnově neutrální.'],
       en: ['Monohydrate only. Everything else costs more without evidence.', 'Look for Creapure or another purity certification.', 'Powder is cheaper than capsules and tastes of nothing.'] },
-    probiotics: { cs: ['Na obalu musí být konkrétní kmen (např. Lactobacillus rhamnosus GR-1), ne jen druh.', 'CFU jsou zaručené do konce expirace, ne při výrobě — tohle si ověřte.', 'Poševní zdraví řeší jiné kmeny než trávení.'],
+    probiotics: { cs: ['Na obalu musí být konkrétní kmen (např. Lactobacillus rhamnosus GR-1), ne jen druh.', 'CFU jsou zaručené do konce expirace, ne při výrobě — tohle si ověř.', 'Poševní zdraví řeší jiné kmeny než trávení.'],
       en: ['The label must name the exact strain (e.g. Lactobacillus rhamnosus GR-1), not just the species.', 'CFU should be guaranteed through end of shelf life, not at manufacture.', 'Vaginal health needs different strains than digestion.'] },
     collagen: { cs: ['Hydrolyzované peptidy, typ I a III na pleť, typ II na klouby.', 'Účinná dávka je 2,5–10 g denně — méně v „krásových" nápojích nestačí.', 'Vitamin C v kombinaci je funkční, ne ozdobný.'],
       en: ['Hydrolysed peptides: type I and III for skin, type II for joints.', 'The working dose is 2.5–10 g a day — beauty drinks with less do not reach it.', 'A vitamin C combination is functional, not decorative.'] },
-    reishi: { cs: ['Musí být napsáno „extrakt z plodnice", ne mycelium na zrnu.', 'Hledejte obsah beta-glukanů nad 25 %, ne jen „polysacharidy".', 'Dvojitá extrakce (voda i alkohol) — u reishi bez ní přijdete o triterpeny.'],
+    reishi: { cs: ['Musí být napsáno „extrakt z plodnice", ne mycelium na zrnu.', 'Hledej obsah beta-glukanů nad 25 %, ne jen „polysacharidy".', 'Dvojitá extrakce (voda i alkohol) — u reishi bez ní přijdeš o triterpeny.'],
       en: ['It must say "fruiting body extract", not mycelium on grain.', 'Look for beta-glucans above 25%, not just "polysaccharides".', 'Dual extraction (water and alcohol) — without it reishi loses its triterpenes.'] },
-    coq10: { cs: ['Po čtyřicítce ubichinol, do té doby stačí ubichinon.', 'V olejové kapsli, ne v prášku — vstřebá se jinak mizivě.', 'Při statinech se dávka obvykle pohybuje výš, proberte ji s lékařem.'],
+    coq10: { cs: ['Po čtyřicítce ubichinol, do té doby stačí ubichinon.', 'V olejové kapsli, ne v prášku — vstřebá se jinak mizivě.', 'Při statinech se dávka obvykle pohybuje výš, prober ji s lékařem.'],
       en: ['Ubiquinol after 40; ubiquinone is fine before that.', 'In an oil capsule, not powder — otherwise absorption is negligible.', 'On statins the dose is usually higher; discuss it with your doctor.'] },
-    b6: { cs: ['Forma P5P je aktivní a šetrnější k nervům.', 'Evropský strop je 12,5 mg denně — americké „PMS" produkty mívají 50–100 mg.', 'Zkontrolujte, kolik B6 už máte v multivitaminu.'],
+    b6: { cs: ['Forma P5P je aktivní a šetrnější k nervům.', 'Evropský strop je 12,5 mg denně — americké „PMS" produkty mívají 50–100 mg.', 'Zkontroluj, kolik B6 už máš v multivitaminu.'],
       en: ['The P5P form is active and gentler on nerves.', 'The EU ceiling is 12.5 mg a day — American PMS products often carry 50–100 mg.', 'Check how much B6 your multivitamin already has.'] },
-    selenium: { cs: ['Selenomethionin se vstřebává lépe než seleničitan.', 'Evropský strop je 255 µg denně — sečtěte i multivitamin a para ořechy.', 'Produkty „na štítnou žlázu" často kombinují selen z více zdrojů.'],
+    selenium: { cs: ['Selenomethionin se vstřebává lépe než seleničitan.', 'Evropský strop je 255 µg denně — sečti i multivitamin a para ořechy.', 'Produkty „na štítnou žlázu" často kombinují selen z více zdrojů.'],
       en: ['Selenomethionine absorbs better than selenite.', 'The EU ceiling is 255 mcg a day — count your multivitamin and Brazil nuts too.', 'Thyroid support products often stack selenium from several sources.'] },
-    inositol: { cs: ['Poměr 40:1 myo ku D-chiro je nejčastější, prášek vychází levněji než kapsle.', 'Denní dávka ve studiích je 2–4 g, což je několik kapslí — čtěte porci.', 'Kombinované PCOS produkty často obsahují i folát a chrom.'],
+    inositol: { cs: ['Poměr 40:1 myo ku D-chiro je nejčastější, prášek vychází levněji než kapsle.', 'Denní dávka ve studiích je 2–4 g, což je několik kapslí — čti porci.', 'Kombinované PCOS produkty často obsahují i folát a chrom.'],
       en: ['A 40:1 myo to D-chiro ratio is standard; powder works out cheaper than capsules.', 'Study doses are 2–4 g a day, which is several capsules — read the serving size.', 'Combined PCOS products often add folate and chromium.'] },
-    melatonin: { cs: ['Začněte na 0,5–1 mg. Studie pracují s 0,5–3 mg. Běžné 5mg tablety jsou nad tímto rozpětím a vyšší dávka neznamená rychlejší usnutí.', 'Klasická tableta na usnutí, prodloužené uvolňování na noční buzení.', 'V Česku je nad 2 mg na předpis — nižší dávky koupíte volně.'],
+    melatonin: { cs: ['Začni na 0,5–1 mg. Studie pracují s 0,5–3 mg. Běžné 5mg tablety jsou nad tímto rozpětím a vyšší dávka neznamená rychlejší usnutí.', 'Klasická tableta na usnutí, prodloužené uvolňování na noční buzení.', 'V Česku je nad 2 mg na předpis — nižší dávky koupíš volně.'],
       en: ['Start at 0.5–1 mg. The usual 5 mg tablets are far more than most women need.', 'Immediate release for falling asleep, extended release for night waking.', 'Higher doses are prescription-only in much of Europe.'] },
-    ashwagandha: { cs: ['Standardizovaný extrakt KSM-66 nebo Sensoril, ne mletý kořen.', 'KSM-66 je z kořene a spíš energizující, Sensoril i z listů a spíš tlumivý.', 'Vyhněte se, pokud berete léky na štítnou žlázu, bez konzultace.'],
+    ashwagandha: { cs: ['Standardizovaný extrakt KSM-66 nebo Sensoril, ne mletý kořen.', 'KSM-66 je z kořene a spíš energizující, Sensoril i z listů a spíš tlumivý.', 'Vyhni se, pokud bereš léky na štítnou žlázu, bez konzultace.'],
       en: ['A standardised KSM-66 or Sensoril extract, not powdered root.', 'KSM-66 is root-only and more energising; Sensoril includes leaf and is more sedating.', 'Avoid without advice if you take thyroid medication.'] }
   };
 
@@ -2292,13 +2292,13 @@
   /* what it actually does in the body, and why that matters for women */
   const WHAT = {
     'vitamin-d3': {
-      cs: 'Není to vlastně vitamin, ale hormon — tělo si ho vyrábí z cholesterolu, když na kůži dopadne UVB záření. Bez něj vstřebáte jen 10–15 % vápníku z jídla místo 30–40 %. Receptory pro vitamin D má skoro každá buňka v těle, včetně vaječníků a imunitních buněk, což vysvětluje, proč se při nízké hladině hlásí únava, časté infekce i zhoršená nálada. Od října do března je v našich zeměpisných šířkách slunce příliš nízko na to, aby kůže cokoli vyrobila.',
+      cs: 'Není to vlastně vitamin, ale hormon — tělo si ho vyrábí z cholesterolu, když na kůži dopadne UVB záření. Bez něj vstřebáš jen 10–15 % vápníku z jídla místo 30–40 %. Receptory pro vitamin D má skoro každá buňka v těle, včetně vaječníků a imunitních buněk, což vysvětluje, proč se při nízké hladině hlásí únava, časté infekce i zhoršená nálada. Od října do března je v našich zeměpisných šířkách slunce příliš nízko na to, aby kůže cokoli vyrobila.',
       en: 'It is not really a vitamin but a hormone — your skin makes it from cholesterol when UVB hits it. Without it you absorb only 10–15% of dietary calcium instead of 30–40%. Almost every cell has vitamin D receptors, including ovaries and immune cells, which is why low levels show up as fatigue, frequent infections and low mood. From October to March the sun sits too low here for skin to make any.' },
     magnesium: {
       cs: 'Podílí se na více než 300 enzymatických reakcích — od tvorby energie po uvolnění svalu. Právě uvolnění je klíč: vápník sval stahuje, hořčík ho pouští. Proto se nedostatek projevuje křečemi, ztuhlou čelistí, bušením srdce i tím, že v noci nejde vypnout hlava. Estrogen ovlivňuje hladinu hořčíku v průběhu cyklu, takže před menstruací bývá nejníž — odtud chuť na čokoládu, která je jeho dobrým zdrojem.',
       en: 'It takes part in over 300 enzyme reactions, from making energy to relaxing muscle. Relaxation is the key part: calcium contracts a muscle, magnesium releases it. That is why shortage shows up as cramps, a clenched jaw, palpitations and a mind that will not switch off at night. Estrogen shifts magnesium across the cycle, so it dips lowest before your period — which is where the chocolate craving comes from.' },
     iron: {
-      cs: 'Tvoří jádro hemoglobinu, který rozváží kyslík do každé buňky. Když ho ubývá, tělo šetří — nejdřív na energii, soustředění a teplotě rukou. Menstruující žena ztrácí každý cyklus 30–40 ml krve a s ní 15–30 mg železa; při silném krvácení i několikanásobek. Zásoby se měří ferritinem, ne hemoglobinem: hemoglobin klesá až jako poslední, kdy jsou sklady dávno prázdné. Proto můžete být vyčerpaná s „normálním krevním obrazem".',
+      cs: 'Tvoří jádro hemoglobinu, který rozváží kyslík do každé buňky. Když ho ubývá, tělo šetří — nejdřív na energii, soustředění a teplotě rukou. Menstruující žena ztrácí každý cyklus 30–40 ml krve a s ní 15–30 mg železa; při silném krvácení i několikanásobek. Zásoby se měří ferritinem, ne hemoglobinem: hemoglobin klesá až jako poslední, kdy jsou sklady dávno prázdné. Proto můžeš být vyčerpaná s „normálním krevním obrazem".',
       en: 'It forms the core of haemoglobin, which carries oxygen to every cell. As it drops, the body rations — first on energy, focus and warm hands. A menstruating woman loses 30–40 ml of blood each cycle and 15–30 mg of iron with it, several times that with heavy bleeding. Stores are measured by ferritin, not haemoglobin: haemoglobin falls last, when the warehouse is long empty. That is how you can be exhausted with "normal blood work".' },
     'omega-3': {
       cs: 'EPA a DHA se zabudovávají přímo do membrán buněk a mění jejich pružnost — nejvíc v mozku, sítnici a srdci. Z EPA tělo vyrábí signální látky, které zánět tlumí, zatímco z omega-6 ty, které ho spouštějí. Poměr v jídelníčku tak doslova ladí, jak moc je tělo zanícené. V těhotenství si plod bere DHA z maminčiných zásob bez ohledu na to, kolik jich má — proto se po porodu tak často objevuje mlha v hlavě.',
@@ -2328,7 +2328,7 @@
       cs: 'V aktivní formě P5P je kofaktorem při výrobě serotoninu, dopaminu a GABA — tří látek, které řídí náladu, chuť k jídlu a schopnost se zklidnit. Podílí se i na odbourávání estrogenu v játrech, což je nejčastěji uváděný důvod, proč se zkoumá u PMS. Zároveň pomáhá tvořit hem, takže spolupracuje se železem.',
       en: 'In its active P5P form it is the cofactor for making serotonin, dopamine and GABA — the three that run mood, appetite and the ability to settle. It also takes part in clearing estrogen in the liver, the most commonly cited reason it is studied in PMS. It helps build haem too, so it works alongside iron.' },
     iodine: {
-      cs: 'Je fyzickou součástí hormonů štítné žlázy — atomy jódu se do nich doslova zabudují, a podle jejich počtu vzniká T3 nebo T4. Tyhle hormony určují rychlost metabolismu každé buňky, tedy i to, jak je vám teplo, jak rychle myslíte a jak vypadají vlasy. V těhotenství potřeba stoupá skoro o polovinu, protože plod si vlastní štítnou žlázu vytvoří až kolem 12. týdne a do té doby žije z maminčiných hormonů.',
+      cs: 'Je fyzickou součástí hormonů štítné žlázy — atomy jódu se do nich doslova zabudují, a podle jejich počtu vzniká T3 nebo T4. Tyhle hormony určují rychlost metabolismu každé buňky, tedy i to, jak je ti teplo, jak rychle myslíš a jak vypadají vlasy. V těhotenství potřeba stoupá skoro o polovinu, protože plod si vlastní štítnou žlázu vytvoří až kolem 12. týdne a do té doby žije z maminčiných hormonů.',
       en: 'It is physically part of thyroid hormone — iodine atoms build into the molecule, and their number makes it T3 or T4. Those hormones set the metabolic speed of every cell, including how warm you feel, how quickly you think and how your hair behaves. In pregnancy the need rises by nearly half, because the baby only forms its own thyroid around week 12 and lives on yours until then.' },
     choline: {
       cs: 'Je stavebním kamenem acetylcholinu, přenašeče pro paměť a pozornost, a fosfatidylcholinu, ze kterého jsou membrány všech buněk. V těhotenství se z něj staví hipokampus — oblast mozku pro paměť. Tělo si ho umí vyrobit jen málo a schopnost tvorby zvyšuje estrogen, takže po menopauze potřeba z jídla stoupá.',
