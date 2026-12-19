@@ -210,7 +210,75 @@ Fewer pillars than this and the blog has no breadth; more and nothing ever build
 
 ---
 
-### Pillar 7 — Jak číst výzkum
+### Pillar 2b — Pesticidy a herbicidy (sub-cluster of Pillar 2)
+`/blog/disruptory/pesticidy/`
+
+**Why its own cluster:** it is the one endocrine-disruptor subject where the *European* answer differs sharply from the American one, and where almost every Czech reader is currently being informed by US content about a US regulatory regime. That gap is the opportunity.
+
+**Articles (7)**
+1. Pesticidy a herbicidy v jídle: co platí v EU a co si Češka může odpustit
+2. Glyfosát: proč EFSA a IARC došly k jinému závěru — a proč si neodporují
+3. Atrazin: učebnicový endokrinní disruptor, v EU zakázaný od roku 2004
+4. Organofosfáty a vývoj mozku: proč EU zakázala chlorpyrifos
+5. „Dirty Dozen": co ten seznam měří a co neměří
+6. Mytí, loupání, bio: co reálně sníží rezidua a co je placebo
+7. Co ukazují česká data — rezidua v jídle, které se tu skutečně prodává (SZPI, ÚKZÚZ)
+
+**Infographics**
+- **EU vs. US** — side-by-side of what is banned where. The single most shareable graphic in this pillar.
+- **Hazard vs. riziko** — IARC group 2A holding glyphosate, red meat and night-shift work together, with the explanation
+- **Co skutečně sníží rezidua** — ranked bar: peeling, washing, organic, variety choice
+- **Czech residue monitoring** — SZPI findings, % of samples over limit, by food category
+
+**Note:** this cluster carries the highest misinformation risk on the site in both directions — industry reassurance and NGO alarm. Hazard-vs-risk must be stated explicitly in every article.
+
+---
+
+### Pillar 7 — Mitochondrie a buněčná energie
+`/blog/mitochondrie/`
+
+**Why it exists:** "I'm tired even though I sleep" is one of the most common things women search, and the usual answers (iron, thyroid, sleep hygiene) only cover part of it. Cellular energy production is the mechanism underneath fatigue, exercise capacity, egg quality and ageing — and the site already carries the substrate: `/tema/mito/`, `/tema/energy/`, plus `coq10`, `pqq`, `nad`, `ala`, `creatine`, `taurine`, `glycine`.
+
+This is also Dr Rhonda Patrick's home territory, which makes it the best-sourced pillar on the list.
+
+**Search logic:** *"pořád unavená", "mitochondrie co to je", "CoQ10 k čemu", "NAD+ doplněk", "buněčná energie"*
+
+**Articles (9)**
+1. Proč jsi pořád unavená, i když spíš dost
+2. Co jsou mitochondrie a proč jich máš ve vajíčku nejvíc z celého těla
+3. Jak si tělo vyrábí nové mitochondrie — a co ten proces spouští
+4. CoQ10: komu skutečně pomůže (a proč po čtyřicítce jinak)
+5. NAD+, NMN, NR: co z toho má u člověka data a co jen u myší
+6. Kvalita vajíček a buněčná energie: co se ví o plodnosti po 35
+7. Železo, štítná žláza, B12: tři únavy, které vypadají stejně
+8. Chlad, sauna, hladovka: co z hormeze funguje a co se jen dobře vypráví
+9. Statiny, metformin, antibiotika: léky, které sahají na mitochondrie
+
+**Infographics**
+- **Kde se bere ATP** — one clean diagram of the electron transport chain, in plain Czech
+- **Tři únavy** — decision tree: ferritin / TSH / B12 / cellular, with which test distinguishes them
+- **Myš vs. člověk** — for the NAD+ article: what was shown in which species, at what dose. Reusable template for the whole site.
+
+**Links into:** `/tema/mito/`, `/tema/energy/`, `/doplnek/coq10/`, `/doplnek/pqq/`, `/doplnek/nad/`, `/doplnek/ala/`, `/doplnek/creatine/`, `/doplnek/iron/`, `/doplnek/b12/`
+
+---
+
+### Cornerstone article — Deset změn s největším dopadem
+`/blog/rezim/nejvetsi-zmeny/` · the blog's single most important page
+
+Not a pillar — the **hub** the whole blog points at, and the page most likely to be linked, pinned and cited by AI search.
+
+**The premise:** everything else on the internet ranks lifestyle changes by what shares well. This one ranks them by **strength of evidence**, states the effect size, and says honestly where the evidence is thin. Expect the ranking to be unfashionable — strength training and morning light will outrank most things people currently spend money on.
+
+**Structure:** ten entries, each with: what it is · what the evidence actually shows · effect size · how strong the evidence is (reusing the site's existing `ev: 1–3` grades) · what it costs · one link into the reference layer.
+
+**Infographic:** a single ranked chart — impact on the vertical axis, evidence strength as colour. This is the pin that can carry the whole blog.
+
+**It must be updatable.** Give it a visible `Last reviewed` date and revisit it twice a year.
+
+---
+
+### Pillar 8 — Jak číst výzkum
 `/blog/vyzkum/` · Cross-cutting, one post a month
 
 **Why it exists:** It is the reason to trust the other six. It is also the cheapest defensible moat — nobody in this space in Czech is teaching evidence literacy, and it generates unusually shareable graphics.

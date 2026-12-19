@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "cyklicka", "runtimeExecutable": "ruby", "runtimeArgs": ["srv.rb"], "port": 8901 }
+  ]
+}

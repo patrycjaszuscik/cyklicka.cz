@@ -1,0 +1,246 @@
+/* ── Cyklická blog — layer on top of app.css ───────────────────────── */
+
+.draft-ribbon {
+  background: var(--dark); color: #fff; text-align: center;
+  font-size: .78rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  padding: 7px 16px;
+}
+.draft-ribbon span { opacity: .62; text-transform: none; letter-spacing: 0; font-weight: 500; }
+
+/* ── hero ── */
+.blog-hero { padding: 54px 0 10px; text-align: center; }
+.blog-hero .eyebrow {
+  display: block; font-size: .74rem; font-weight: 700; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 18px;
+}
+.blog-hero h1 {
+  font-family: var(--font-ui); font-weight: 500; letter-spacing: -.028em;
+  font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.11;
+  max-width: 17ch; margin: 0 auto;
+}
+.blog-hero h1 em {
+  font-family: var(--font-display); font-style: italic; font-weight: 500;
+  letter-spacing: 0; color: var(--accent);
+}
+.blog-hero p {
+  max-width: 50ch; margin: 20px auto 0; color: var(--ink-soft);
+  font-size: 1.04rem; line-height: 1.6;
+}
+.hero-rule-b {
+  width: 64px; height: 1px; margin: 38px auto 0;
+  background: linear-gradient(90deg, transparent, var(--border-lift), transparent);
+}
+
+/* ── section headings — centred, no icons, per house style ── */
+.b-label {
+  display: block; text-align: center; margin: 60px 0 6px;
+  font-family: var(--font-display); font-style: italic; font-weight: 600;
+  font-size: 1.62rem; letter-spacing: -.01em; color: var(--ink);
+}
+.b-sub {
+  display: block; text-align: center; margin: 0 auto 28px;
+  max-width: 46ch; color: var(--ink-dim); font-size: .94rem; line-height: 1.55;
+}
+
+/* ── featured ── */
+.feat {
+  display: grid; grid-template-columns: 1.05fr .95fr; gap: 0;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r-xl); overflow: hidden; box-shadow: var(--shadow-m);
+  text-align: left; width: 100%; cursor: pointer; font: inherit; color: inherit;
+  transition: box-shadow .3s var(--ease), transform .3s var(--ease);
+}
+.feat:hover { box-shadow: var(--shadow-l); transform: translateY(-2px); }
+.feat-copy { padding: 34px 34px 30px; display: flex; flex-direction: column; }
+.feat-tag {
+  align-self: flex-start; font-size: .7rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: var(--tc);
+  background: color-mix(in srgb, var(--tc) 11%, transparent);
+  padding: 5px 11px; border-radius: 999px;
+}
+.feat-copy h3 {
+  margin: 16px 0 0; font-size: 1.72rem; line-height: 1.17;
+  font-weight: 600; letter-spacing: -.024em;
+}
+.feat-copy p { margin: 13px 0 0; color: var(--ink-soft); font-size: .97rem; line-height: 1.62; }
+.feat-meta {
+  flex-wrap: wrap; row-gap: 6px;
+  margin-top: auto; padding-top: 22px; display: flex; gap: 14px; align-items: center;
+  font-size: .82rem; color: var(--ink-dim);
+}
+.feat-meta .dot { width: 3px; height: 3px; border-radius: 50%; background: var(--border-lift); }
+.feat-art {
+  background: linear-gradient(150deg,
+    color-mix(in srgb, var(--tc) 13%, var(--surface-2)),
+    color-mix(in srgb, var(--tc) 4%, var(--surface-2)));
+  display: flex; align-items: center; justify-content: center; padding: 26px;
+  border-left: 1px solid var(--border);
+}
+.feat-art svg { width: 100%; height: auto; max-width: 320px; }
+
+/* ── pillar grid ── */
+.pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.pillar {
+  position: relative; text-align: left; font: inherit; color: inherit; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r-lg); padding: 22px 20px 20px; overflow: hidden;
+  transition: border-color .28s var(--ease), box-shadow .28s var(--ease), transform .28s var(--ease);
+}
+.pillar::before {
+  content: ''; position: absolute; inset: 0 auto 0 0; width: 3px; background: var(--tc);
+}
+.pillar::after {
+  content: ''; position: absolute; right: -34px; top: -34px; width: 104px; height: 104px;
+  border-radius: 50%; background: color-mix(in srgb, var(--tc) 9%, transparent);
+}
+.pillar:hover {
+  border-color: color-mix(in srgb, var(--tc) 42%, var(--border));
+  box-shadow: var(--shadow-m); transform: translateY(-2px);
+}
+.pillar-n {
+  position: relative; z-index: 1; font-family: var(--font-display); font-style: italic;
+  font-size: 1.02rem; color: var(--tc); opacity: .75;
+}
+.pillar h3 {
+  position: relative; z-index: 1; margin: 9px 0 0;
+  font-size: 1.07rem; font-weight: 700; line-height: 1.26; letter-spacing: -.018em;
+}
+.pillar p {
+  position: relative; z-index: 1; margin: 9px 0 0;
+  font-size: .865rem; line-height: 1.5; color: var(--ink-dim);
+}
+.pillar-foot {
+  position: relative; z-index: 1; margin-top: 16px; padding-top: 13px;
+  border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: .76rem; color: var(--ink-dim);
+}
+.pillar-foot b { color: var(--tc); font-weight: 700; }
+.chev { width: 15px; height: 15px; stroke: var(--tc); fill: none; stroke-width: 2;
+        stroke-linecap: round; stroke-linejoin: round; opacity: .5; }
+
+/* ── article rows ── */
+.posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.post {
+  text-align: left; font: inherit; color: inherit; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r-lg); overflow: hidden; display: flex; flex-direction: column;
+  transition: border-color .28s var(--ease), box-shadow .28s var(--ease), transform .28s var(--ease);
+}
+.post:hover { border-color: var(--border-lift); box-shadow: var(--shadow-m); transform: translateY(-2px); }
+.post-art {
+  height: 112px; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(145deg,
+    color-mix(in srgb, var(--tc) 15%, var(--surface-2)),
+    color-mix(in srgb, var(--tc) 5%, var(--surface-2)));
+  border-bottom: 1px solid var(--border);
+}
+.post-art svg { width: 76px; height: 76px; }
+.post-copy { padding: 17px 19px 19px; display: flex; flex-direction: column; flex: 1; }
+.post-tag {
+  font-size: .68rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+  color: var(--tc);
+}
+.post h3 { margin: 8px 0 0; font-size: 1.01rem; font-weight: 600; line-height: 1.32; letter-spacing: -.016em; }
+.post p { margin: 8px 0 0; font-size: .86rem; line-height: 1.52; color: var(--ink-dim); }
+.post-meta {
+  flex-wrap: wrap; row-gap: 6px;
+  margin-top: auto; padding-top: 15px; font-size: .78rem; color: var(--ink-dim);
+  display: flex; gap: 10px; align-items: center;
+}
+.badge-soon {
+  font-size: .68rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--ink-dim); background: var(--surface-3);
+  padding: 3px 9px; border-radius: 999px;
+}
+
+/* ── sources strip ── */
+.srcs {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--r-xl); padding: 32px 30px; text-align: center;
+}
+.srcs h2 {
+  font-family: var(--font-display); font-style: italic; font-weight: 600;
+  font-size: 1.44rem; margin: 0;
+}
+.srcs > p { max-width: 54ch; margin: 12px auto 0; color: var(--ink-soft); font-size: .95rem; line-height: 1.6; }
+.src-list {
+  margin: 24px auto 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+  max-width: 760px;
+}
+.src-chip {
+  font-size: .82rem; color: var(--ink-soft); background: var(--surface-2);
+  border: 1px solid var(--border); border-radius: 999px; padding: 7px 14px;
+}
+.src-chip b { font-weight: 700; color: var(--ink); }
+
+/* ── newsletter ── */
+.news {
+  margin-top: 16px; background: var(--dark); color: #fff;
+  border-radius: var(--r-xl); padding: 34px 30px; text-align: center;
+}
+.news h2 {
+  font-family: var(--font-ui); font-weight: 600; font-size: 1.44rem;
+  letter-spacing: -.022em; margin: 0; color: #fff;
+}
+.news h2 em { font-family: var(--font-display); font-style: italic; color: #f1b9ce; }
+.news p { max-width: 44ch; margin: 11px auto 0; color: rgba(255,255,255,.66); font-size: .92rem; line-height: 1.58; }
+.news-form { margin: 22px auto 0; display: flex; gap: 8px; max-width: 420px; }
+.news-form input {
+  flex: 1; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.08);
+  color: #fff; border-radius: 999px; padding: 12px 18px; font: inherit; font-size: .92rem;
+}
+.news-form input::placeholder { color: rgba(255,255,255,.42); }
+.news-form button {
+  border: 0; background: var(--accent); color: #fff; border-radius: 999px;
+  padding: 12px 22px; font: inherit; font-weight: 700; font-size: .92rem; cursor: pointer;
+}
+.news small { display: block; margin-top: 13px; color: rgba(255,255,255,.4); font-size: .78rem; }
+
+.blog-foot {
+  margin: 56px 0 0; padding: 30px 0 46px; border-top: 1px solid var(--border);
+  text-align: center; color: var(--ink-dim); font-size: .86rem; line-height: 1.6;
+}
+.blog-foot a { color: var(--accent); text-decoration: none; }
+
+/* ── responsive ── */
+@media (max-width: 1000px) {
+  .pillars { grid-template-columns: repeat(2, 1fr); }
+  .posts { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 760px) {
+  .feat { grid-template-columns: 1fr; }
+  .feat-art { border-left: 0; border-top: 1px solid var(--border); order: -1; padding: 22px; }
+  .feat-copy { padding: 24px 22px 22px; }
+  .feat-copy h3 { font-size: 1.42rem; }
+  .blog-hero { padding: 34px 0 6px; }
+  .b-label { margin: 46px 0 6px; font-size: 1.4rem; }
+}
+@media (max-width: 560px) {
+  .pillars, .posts { grid-template-columns: 1fr; }
+  .srcs, .news { padding: 26px 20px; }
+}
+
+/* ── fixes: overflow guards + text contrast on pale tier colours ───── */
+
+/* grid/flex children default to min-width:auto, which lets long rows
+   push the document wider than the viewport. */
+.feat, .feat-copy, .feat-art, .pillar, .post, .post-copy, .srcs, .news { min-width: 0; }
+.feat-copy h3, .post h3, .pillar h3 { overflow-wrap: anywhere; }
+.src-chip { flex: 0 0 auto; }
+.news-form input { min-width: 0; }
+
+/* --d6 moss and --d7 amber are too light for small text on the warm
+   background — same contrast problem flagged on herbs/adaptogens.
+   Deepen the tier colour for anything set in type. */
+.pillar, .post, .feat { --tcd: color-mix(in srgb, var(--tc) 74%, #170c12); }
+.pillar-n       { color: var(--tcd); opacity: .8; }
+.pillar-foot b  { color: var(--tcd); }
+.post-tag       { color: var(--tcd); }
+.feat-tag       { color: var(--tcd); background: color-mix(in srgb, var(--tc) 13%, transparent); }
+.chev           { stroke: var(--tcd); }
+
+/* keep the featured graphic neutral so its own three tier colours read true */
+.feat-art {
+  background: linear-gradient(150deg, var(--surface-2), color-mix(in srgb, var(--surface-2) 55%, var(--surface)));
+}
