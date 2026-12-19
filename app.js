@@ -2176,7 +2176,7 @@
           { n: 'D2 (ergokalciferol)', f: 'Rostlinná varianta', d: 'Z hub, slabší a kratší účinek na hladinu 25-OH-D.' },
           { n: 'D3 v oleji', f: 'Lepší vstřebání', d: 'Kapky v oleji nebo měkké kapsle se vstřebají líp než suché tablety, protože jde o vitamin rozpustný v tucích.' }
         ],
-        mix: 'Ber ho s jídlem, ve kterém je tuk — bez něj se vstřebá jen zlomek. Doplň K2, aby vápník mířil do kostí a ne do cév, a hořčík, bez kterého se vitamin D v játrech vůbec neaktivuje. Evropský strop je 4 000 IU denně a vyšší dávky patří až po změření hladiny 25-OH-D. Pokud si necháš hladinu změřit, udělej to na konci zimy, kdy bývá nejnižší — hodnota z léta ti o vašem riziku nic neřekne.'
+        mix: 'Ber ho s jídlem, ve kterém je tuk — bez něj se vstřebá jen zlomek. Doplň K2, aby vápník mířil do kostí a ne do cév, a hořčík, bez kterého se vitamin D v játrech vůbec neaktivuje. Evropský strop je 4 000 IU denně a vyšší dávky patří až po změření hladiny 25-OH-D. Pokud si necháš hladinu změřit, udělej to na konci zimy, kdy bývá nejnižší — hodnota z léta ti o riziku nic neřekne.'
       },
       en: { intro: 'With vitamin D the season decides everything. Above the 50th parallel — and all of Czechia lies higher — the sun sits so low from October to March that almost no UVB reaches the ground and skin makes essentially none. Supplementing therefore matters mainly in that window, while in summer a quarter of an hour outdoors with bare arms is enough. Newer work also agrees that the often-quoted 400 IU is closer to a rickets-prevention minimum than a dose that maintains a decent level.',
         list: [
