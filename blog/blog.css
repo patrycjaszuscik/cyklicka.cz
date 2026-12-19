@@ -1,4 +1,12 @@
 /* ── Cyklická blog — layer on top of app.css ───────────────────────── */
+/* WARNING: this loads AFTER app.css, in the same global namespace. app.css
+   already owns short names like .art (a 26px SVG icon), plus .progress
+   and .src-list — colliding with one silently breaks the page. Before adding
+   a class, diff your class names against app.css:
+     comm -12 <(grep -ho '^\s*\.[a-z][a-z0-9-]*' blog/*.css | tr -d ' .' | sort -u) \
+              <(grep -o '\.[a-z][a-z0-9-]*' app.css | tr -d '.' | sort -u)
+   Anything it prints is a collision. .segmented is reused on purpose —
+   it is the site's language control. */
 
 .draft-ribbon {
   background: var(--dark); color: #fff; text-align: center;
